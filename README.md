@@ -1,6 +1,6 @@
 # Pacman 1.0 - renewed edition
 
-Browser re-implementation of **Pacman 1.0** (Radek Beran, 2003, Delphi 7, MatFyz school project) in TypeScript,
+Browser re-implementation of **Pacman 1.0** (Radek Beran, 2003, Delphi 7, school project) in TypeScript,
 with the original rules, levels, graphics, sounds and screen layout. The repository is an npm workspaces monorepo:
 the game, the level editor (re-implementation of the original `PEditor.exe`) and the shared packages they both use.
 
