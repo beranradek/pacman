@@ -42,10 +42,10 @@ bitmaps only.
 
 No installation is needed. Use one of these ways in Chrome (or another current browser):
 
-- **Online:** open the game on GitHub Pages - `https://<github-user>.github.io/<repository>/`
-  (the level editor is at `.../editor/`). Available when the repository is on GitHub, see [Publish](#publish-on-github-pages).
-- **One file, offline:** download `pacman.html` (from the same site: `.../pacman.html`, or build it, see below),
-  save it anywhere and open it with a double click. The level editor is `pacman-editor.html`.
+- **Online:** https://beranradek.github.io/pacman/ - the level editor is at https://beranradek.github.io/pacman/editor/
+- **One file, offline:** download [pacman.html](https://beranradek.github.io/pacman/pacman.html) (in Chrome: right
+  click > Save link as), save it anywhere and open it with a double click. The level editor is
+  [pacman-editor.html](https://beranradek.github.io/pacman/pacman-editor.html).
 
 Settings, highscores and unlocked levels are saved in the browser, separately for each address or file location.
 
@@ -84,10 +84,9 @@ and the one-file downloads `pacman.html` and `pacman-editor.html`. Copy `site/` 
 
 The workflow `.github/workflows/pages.yml` tests, builds and publishes `site/` on every push to `main`.
 
-1. Push the repository to GitHub. GitHub Pages is free for public repositories; private repositories need a paid plan.
-2. In the repository: Settings > Pages > Build and deployment > Source: **GitHub Actions**.
-3. Push to `main` (or run the workflow by hand in the Actions tab). The game is then at
-   `https://<github-user>.github.io/<repository>/`.
+It is set up for https://github.com/beranradek/pacman (Settings > Pages > Source: **GitHub Actions**). GitHub Pages and
+Actions are free for public repositories. The repository uses SHA-256 object ids, so the workflow checks out with plain
+`git` commands: `actions/checkout` does not support SHA-256 repositories.
 
 ## How the shared packages are consumed
 
