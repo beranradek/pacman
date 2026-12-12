@@ -1,0 +1,37 @@
+{signatura: cislo standardniho levelu (u mapy 0) }
+s 32
+{jmeno levelu}
+j Vodní vír
+{rozmery herniho pole}
+r 15 30
+{herni plan, 0-prazdne pole; 1-zed; 2-kulicka;}
+p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+p 1 1 1 1 1 2 2 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 1 1 1 1 1
+p 0 0 0 0 0 1 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 1 0 0 0 0 0
+p 0 0 0 0 0 0 1 1 0 2 1 1 1 1 1 1 1 1 1 1 2 0 1 1 0 0 0 1 1 1
+p 0 1 1 1 0 0 0 0 1 2 2 2 2 2 2 2 2 2 2 2 2 1 0 0 0 0 0 0 0 0
+p 0 0 2 2 0 0 0 0 0 1 1 2 2 1 1 1 1 2 2 1 1 0 0 0 2 2 2 0 0 0
+p 0 2 0 0 2 0 0 0 0 2 0 1 2 2 2 2 2 2 1 0 0 0 0 2 2 1 2 2 0 0
+p 2 0 1 1 2 1 1 2 2 0 0 0 1 2 1 1 2 1 0 0 0 1 1 2 1 2 1 2 0 0
+p 2 0 0 0 0 0 0 0 0 0 0 0 1 2 2 2 2 1 0 0 0 0 0 2 2 2 2 2 0 0
+p 0 1 1 2 1 1 2 1 1 2 0 0 0 1 2 2 1 0 0 0 1 1 0 0 2 1 2 1 1 0
+p 0 0 0 0 0 0 0 2 2 0 0 0 0 1 2 2 1 0 0 0 0 0 0 0 2 1 2 0 0 0
+p 0 0 1 1 0 2 2 1 1 2 2 0 0 1 2 2 1 0 0 1 1 2 2 2 2 1 2 2 2 2
+p 0 0 0 2 2 1 1 1 1 1 1 2 0 0 2 2 0 0 2 2 0 2 1 2 2 1 2 2 1 2
+p 2 2 2 1 1 1 1 1 1 1 1 1 2 2 1 1 2 2 0 0 2 2 1 2 1 2 1 0 1 2
+p 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 2 2 1 2 2 2 1 2 2
+{souradnice pro 4 mozne hrace}
+h 3 7
+h 3 24
+h 4 9
+h 4 22
+{pocet nepratel a jejich souradnice}
+n 2
+n 4 3
+n 11 21
+{agresivita nepratel (1-5), nejvyssi agresivita je 5}
+a 5
+{typ zdi}
+z 6
+{vyskyt bonusu: pozirani nepr., zpomaleni, neviditelnost, +zivot, +body}
+b 1 1 1 1 1

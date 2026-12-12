@@ -1,0 +1,182 @@
+object DSetup: TDSetup
+  Left = 380
+  Top = 243
+  Width = 303
+  Height = 360
+  HelpContext = 3
+  BorderIcons = [biSystemMenu, biMinimize]
+  Caption = 'Nastavení'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {
+    0000010001002020000000000000A80C00001600000028000000200000004000
+    00000100180000000000800C000000000000000000000000000000000000D8B2
+    A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A855555500
+    0000000000000000000000000000000000000000000000000000474747D8B2A8
+    ... (3262 bytes total, saved to images/)}
+  OldCreateOrder = False
+  OnCreate = FormCreate
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 16
+    Top = 8
+    Width = 61
+    Height = 13
+    Caption = 'Počet hráčů:'
+  end
+  object Label2: TLabel
+    Left = 16
+    Top = 128
+    Width = 104
+    Height = 13
+    Caption = 'Předefinování kláves:'
+  end
+  object Image1: TImage
+    Left = 16
+    Top = 152
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object Image2: TImage
+    Left = 16
+    Top = 184
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object Image3: TImage
+    Left = 16
+    Top = 216
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object Image4: TImage
+    Left = 16
+    Top = 248
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object PHracu: TComboBox
+    Left = 96
+    Top = 8
+    Width = 145
+    Height = 21
+    HelpContext = 3
+    ItemHeight = 13
+    ItemIndex = 1
+    TabOrder = 0
+    Text = '2'
+    Items.Strings = (
+      '1'
+      '2'
+      '3'
+      '4')
+  end
+  object Zvuky: TRadioGroup
+    Left = 16
+    Top = 40
+    Width = 225
+    Height = 73
+    HelpContext = 3
+    Caption = ' Zvuky: '
+    ItemIndex = 0
+    Items.Strings = (
+      'zapnuto'
+      'vypnuto')
+    TabOrder = 1
+  end
+  object OKbtn: TButton
+    Left = 104
+    Top = 288
+    Width = 81
+    Height = 25
+    Caption = 'OK'
+    ModalResult = 1
+    TabOrder = 2
+  end
+  object Button2: TButton
+    Left = 200
+    Top = 288
+    Width = 81
+    Height = 25
+    Caption = 'Cancel'
+    ModalResult = 2
+    TabOrder = 3
+  end
+  object Player1: TEdit
+    Left = 56
+    Top = 152
+    Width = 225
+    Height = 21
+    HelpContext = 3
+    ReadOnly = True
+    TabOrder = 4
+    Text = 'Klávesy 1. hráče'
+    OnEnter = Player1Enter
+    OnKeyDown = Player1KeyDown
+  end
+  object Player2: TEdit
+    Left = 56
+    Top = 184
+    Width = 225
+    Height = 21
+    HelpContext = 3
+    ReadOnly = True
+    TabOrder = 5
+    Text = 'Klávesy 2. hráče'
+    OnEnter = Player2Enter
+    OnKeyDown = Player2KeyDown
+  end
+  object Player3: TEdit
+    Left = 56
+    Top = 216
+    Width = 225
+    Height = 21
+    HelpContext = 3
+    ReadOnly = True
+    TabOrder = 6
+    Text = 'Klávesy 3. hráče'
+    OnEnter = Player3Enter
+    OnKeyDown = Player3KeyDown
+  end
+  object Player4: TEdit
+    Left = 56
+    Top = 248
+    Width = 225
+    Height = 21
+    HelpContext = 3
+    ReadOnly = True
+    TabOrder = 7
+    Text = 'Klávesy 4. hráče'
+    OnEnter = Player4Enter
+    OnKeyDown = Player4KeyDown
+  end
+end

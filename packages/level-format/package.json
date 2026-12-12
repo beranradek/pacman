@@ -1,0 +1,15 @@
+{
+  "name": "@pacman/level-format",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pacman 1.0 level file format (.lvl): parser, serializer, validation, Windows-1250 helpers",
+  "author": "Radek Beran <radek.beran@etnetera.cz>",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@pacman/gdi-sprites",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GDI primitive rasterizer and the pacman and monster sprites of Pacman 1.0",
+  "author": "Radek Beran <radek.beran@etnetera.cz>",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  }
+}

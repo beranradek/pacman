@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pacman Editor</title>
+  </head>
+  <body>
+    <div id="app">
+      <nav id="menubar" class="menubar" aria-label="Main menu"></nav>
+      <main id="stage" class="stage">
+        <div id="toolbar-band" class="toolbar-band"></div>
+        <div id="form-holder" class="form-holder"></div>
+        <canvas id="map" class="map" aria-label="Level map: left button paints with the active tool, right button erases"></canvas>
+      </main>
+    </div>
+    <div id="modal-root"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

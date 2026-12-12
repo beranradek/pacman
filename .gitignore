@@ -1,0 +1,17 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-single/
+site/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Original 2003 binaries (the installer and PEditor.exe): not part of the renewed edition
+reference/original-install/
+reference/editor/original/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

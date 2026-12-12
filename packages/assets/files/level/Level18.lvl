@@ -1,0 +1,41 @@
+{signatura: cislo standardniho levelu (u mapy 0) }
+s 18
+{jmeno levelu}
+j Koloseum
+{rozmery herniho pole} 
+r 15 23
+{herni plan, 0-prazdne pole; 1-zed; 2-kulicka;}
+p 0 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0
+p 0 0 0 0 0 0 0 0 0 1 2 2 2 1 1 0 0 0 0 0 0 0 0
+p 0 0 0 0 0 0 1 1 2 2 2 2 2 2 2 1 1 0 0 0 0 0 0
+p 0 0 0 0 0 0 1 2 2 1 1 0 1 1 2 2 1 0 0 0 0 0 0
+p 0 0 0 0 0 1 2 2 1 0 0 2 0 0 1 2 2 1 0 0 0 0 0
+p 0 0 0 0 0 1 2 1 0 0 2 2 2 0 0 1 2 1 0 0 0 0 0
+p 0 0 0 0 1 2 2 1 0 1 2 1 2 1 0 1 2 2 1 0 0 0 0
+p 0 0 0 0 1 2 1 0 2 2 2 2 2 2 2 0 1 2 1 0 0 0 0
+p 0 0 0 0 1 2 2 1 0 1 2 1 2 1 0 1 2 2 1 0 0 0 0
+p 0 0 0 0 0 1 2 1 0 0 2 2 2 0 0 1 2 1 0 0 0 0 0
+p 0 0 0 0 0 1 2 2 1 0 0 2 0 0 1 2 2 1 0 0 0 0 0
+p 0 0 0 0 0 0 1 2 2 1 1 0 1 1 2 2 1 0 0 0 0 0 0
+p 0 0 0 0 0 0 1 1 2 2 2 2 2 2 2 1 1 0 0 0 0 0 0
+p 0 0 0 0 0 0 0 0 1 1 2 2 2 1 1 0 0 0 0 0 0 0 0
+p 0 0 0 0 0 0 0 0 0 0 1 1 1 0 0 0 0 0 0 0 0 0 0
+{souradnice pro 4 mozne hrace}
+h 1 1
+h 1 23
+h 15 1
+h 15 23
+{pocet nepratel a jejich souradnice}
+n 6
+n 6 9
+n 6 15
+n 10 9
+n 10 15
+n 8 6
+n 8 18
+{agresivita nepratel (1-5), nejvyssi agresivita je 5}
+a 2
+{typ zdi}
+z 2
+{vyskyt bonusu: pozirani nepr., zpomaleni, neviditelnost, +zivot, +body}
+b 0 1 0 1 1

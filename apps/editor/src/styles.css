@@ -1,0 +1,116 @@
+/* Editor page layout and the main form of PEditor.exe; the window chrome comes from @pacman/ui-classic. */
+
+:root {
+  /* Form colour $00D8D1D3 */
+  --form-bg: #d3d1d8;
+  --toolbar-bg: #f5f5f5;
+}
+
+html,
+body {
+  background: var(--form-bg);
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.stage {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+}
+
+/* The toolbar background reaches the window edges, as in a wide window. */
+.toolbar-band {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 25px;
+  background: var(--toolbar-bg);
+  border-top: 1px solid var(--mid);
+  box-shadow: inset 0 1px 0 var(--light);
+  zoom: var(--ui-zoom, 1);
+}
+
+.form-holder {
+  position: absolute;
+}
+
+.form {
+  position: relative;
+  width: 781px;
+  height: 569px;
+  zoom: var(--ui-zoom, 1);
+  /* Exact pixel fonts (see .menubar in @pacman/ui-classic) */
+  will-change: transform;
+}
+
+/* Text in the edits as in the reference capture */
+.form .edit {
+  padding: 0 2px 2px;
+}
+
+.form .groupbox-caption {
+  background: var(--form-bg);
+}
+
+.map {
+  position: absolute;
+  display: block;
+  image-rendering: pixelated;
+  touch-action: none;
+}
+
+/* ---- toolbar (TToolBar, rendered flat like the reference capture) ---- */
+
+.toolbar {
+  background: var(--toolbar-bg);
+  border-top: 1px solid var(--mid);
+  box-shadow: inset 0 1px 0 var(--light);
+}
+
+.tool-button {
+  padding: 0;
+  margin: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: default;
+}
+
+.tool-button img {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  image-rendering: pixelated;
+}
+
+.tool-button:hover {
+  border-color: var(--light) var(--shadow) var(--shadow) var(--light);
+}
+
+.tool-button:active {
+  border-color: var(--shadow) var(--light) var(--light) var(--shadow);
+}
+
+.tool-button:active img {
+  left: 3px;
+  top: 3px;
+}
+
+.tool-button:focus-visible {
+  outline: 1px dotted #000;
+  outline-offset: -3px;
+}
+
+.tool-separator {
+  background: #aeaeae;
+}
+
+/* Note lines: white text on the light form colour, as in the original. */
+.note {
+  color: #fff;
+}

@@ -1,0 +1,664 @@
+object Editor: TEditor
+  Left = 204
+  Top = 75
+  Width = 789
+  Height = 622
+  BorderIcons = [biSystemMenu, biMinimize]
+  Caption = 'Pacman Editor - Nový level'
+  Color = 14209491  // $00D8D1D3 (BGR)
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {
+    0000010001002020000000000000A80C00001600000028000000200000004000
+    00000100180000000000800C000000000000000000000000000000000000D8B2
+    A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A855555500
+    0000000000000000000000000000000000000000000000000000474747D8B2A8
+    ... (3262 bytes total, saved to images/)}
+  Menu = Menu
+  OldCreateOrder = False
+  OnClose = FormClose
+  OnCreate = FormCreate
+  PixelsPerInch = 96
+  TextHeight = 13
+  object wall1: TImage
+    Left = 424
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000130B0000130B0000000000000000
+      00009D9B9B1615150B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B
+      0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall2: TImage
+    Left = 456
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000230B0000230B0000000000000000
+      000000004E00004E00004F00004F00004F00004E00004F00004F00004F00004E
+      00004F00004F00005000005000004F00004F00004E00004F00004F00004F0000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall3: TImage
+    Left = 488
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000130B0000130B0000000000000000
+      0000800000860D0A870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B
+      870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall4: TImage
+    Left = 520
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000230B0000230B0000000000000000
+      000032470A2D41002D41002D41002D41002D41002D41002D41002D41002D4100
+      2D41002D41002D41002D41002D41002D41002D41002D41002D41002D41002D41
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object ball: TImage
+    Left = 584
+    Top = 200
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000200B0000200B0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pac1: TImage
+    Left = 424
+    Top = 200
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000E30E0000E30E0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2334 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pac2: TImage
+    Left = 456
+    Top = 200
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000E30E0000E30E0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2334 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pac3: TImage
+    Left = 488
+    Top = 200
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000E30E0000E30E0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2334 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pac4: TImage
+    Left = 520
+    Top = 200
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000E30E0000E30E0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2334 bytes total, saved to images/)}
+    Visible = False
+  end
+  object enemy: TImage
+    Left = 552
+    Top = 200
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000C30E0000C30E0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object background: TImage
+    Left = 616
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000F00A0000F00A0000000000000000
+      0000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+      FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object NameText: TLabel
+    Left = 8
+    Top = 40
+    Width = 65
+    Height = 13
+    Caption = 'Název levelu:'
+  end
+  object Label1: TLabel
+    Left = 377
+    Top = 2
+    Width = 91
+    Height = 13
+    Caption = 'Agresivita nepřátel:'
+  end
+  object Label2: TLabel
+    Left = 8
+    Top = 72
+    Width = 91
+    Height = 13
+    Caption = 'Agresivita nepřátel:'
+  end
+  object Label3: TLabel
+    Left = 416
+    Top = 45
+    Width = 78
+    Height = 13
+    Caption = 'Bonusy v levelu:'
+  end
+  object Label4: TLabel
+    Left = 536
+    Top = 40
+    Width = 91
+    Height = 13
+    Caption = '"Požírání" nepřátel'
+  end
+  object Label5: TLabel
+    Left = 536
+    Top = 64
+    Width = 92
+    Height = 13
+    Caption = 'Zpomalení nepřátel'
+  end
+  object Label6: TLabel
+    Left = 536
+    Top = 88
+    Width = 61
+    Height = 13
+    Caption = 'Neviditelnost'
+  end
+  object Label7: TLabel
+    Left = 672
+    Top = 40
+    Width = 29
+    Height = 13
+    Caption = 'Životy'
+  end
+  object Label8: TLabel
+    Left = 672
+    Top = 64
+    Width = 24
+    Height = 13
+    Caption = 'Body'
+  end
+  object Label9: TLabel
+    Left = 8
+    Top = 104
+    Width = 122
+    Height = 13
+    Caption = 'Číslo standardního levelu:'
+  end
+  object Label10: TLabel
+    Left = 16
+    Top = 528
+    Width = 208
+    Height = 13
+    Caption = 'Pozn.: Levely ukládejte do adresáře "level".'
+    Color = 14209491  // $00D8D1D3 (BGR)
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindow
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentColor = False
+    ParentFont = False
+  end
+  object Label11: TLabel
+    Left = 48
+    Top = 544
+    Width = 665
+    Height = 13
+    Caption = 
+      ' Pro přidání standardního levelu do hry zvyšte počet levelů v 1.' +
+      ' řádku souboru "pconfig.ini" a jméno souboru s levelem připište ' +
+      'do "plevel.ini"'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindow
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = []
+    ParentFont = False
+  end
+  object Ed: TPaintBox
+    Left = 0
+    Top = 128
+    Width = 780
+    Height = 390
+    OnMouseDown = EdMouseDown
+    OnMouseMove = EdMouseMove
+    OnPaint = EdPaint
+  end
+  object wall5: TImage
+    Left = 552
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000200B0000200B0000000000000000
+      000021218B1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A
+      1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall6: TImage
+    Left = 584
+    Top = 168
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000000B0000000B0000000000000000
+      0000C88230C8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812E
+      C8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC881
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object ToolBar1: TToolBar
+    Left = 0
+    Top = 0
+    Width = 781
+    Height = 25
+    Caption = 'ToolBar1'
+    Color = clBtnFace
+    Customizable = True
+    Images = Icons
+    ParentColor = False
+    TabOrder = 0
+    object ToolButton2: TToolButton
+      Left = 0
+      Top = 2
+      Caption = 'ToolButton2'
+      ImageIndex = 0
+      OnClick = Nastlevel1Click
+    end
+    object ToolButton3: TToolButton
+      Left = 23
+      Top = 2
+      Caption = 'ToolButton3'
+      ImageIndex = 1
+      OnClick = OtevritClick
+    end
+    object ToolButton4: TToolButton
+      Left = 46
+      Top = 2
+      Caption = 'ToolButton4'
+      ImageIndex = 2
+      OnClick = ToolButton4Click
+    end
+    object ToolButton5: TToolButton
+      Left = 69
+      Top = 2
+      Width = 8
+      Caption = 'ToolButton5'
+      ImageIndex = 1
+      Style = tbsSeparator
+    end
+    object ToolButton6: TToolButton
+      Left = 77
+      Top = 2
+      Caption = 'ToolButton6'
+      ImageIndex = 9
+      OnClick = ToolButton6Click
+    end
+    object ToolButton7: TToolButton
+      Left = 100
+      Top = 2
+      Caption = 'ToolButton7'
+      ImageIndex = 10
+      OnClick = ToolButton7Click
+    end
+    object ToolButton8: TToolButton
+      Left = 123
+      Top = 2
+      Caption = 'ToolButton8'
+      ImageIndex = 11
+      OnClick = ToolButton8Click
+    end
+    object ToolButton9: TToolButton
+      Left = 146
+      Top = 2
+      Caption = 'ToolButton9'
+      ImageIndex = 12
+      OnClick = ToolButton9Click
+    end
+    object ToolButton22: TToolButton
+      Left = 169
+      Top = 2
+      Caption = 'ToolButton22'
+      ImageIndex = 16
+      OnClick = ToolButton22Click
+    end
+    object ToolButton23: TToolButton
+      Left = 192
+      Top = 2
+      Caption = 'ToolButton23'
+      ImageIndex = 15
+      OnClick = ToolButton23Click
+    end
+    object ToolButton16: TToolButton
+      Left = 215
+      Top = 2
+      Caption = 'ToolButton16'
+      ImageIndex = 8
+      OnClick = ToolButton16Click
+    end
+    object ToolButton11: TToolButton
+      Left = 238
+      Top = 2
+      Width = 8
+      Caption = 'ToolButton11'
+      ImageIndex = 5
+      Style = tbsSeparator
+    end
+    object ToolButton10: TToolButton
+      Left = 246
+      Top = 2
+      Caption = 'ToolButton10'
+      ImageIndex = 3
+      OnClick = ToolButton10Click
+    end
+    object ToolButton13: TToolButton
+      Left = 269
+      Top = 2
+      Caption = 'ToolButton13'
+      ImageIndex = 5
+      OnClick = ToolButton13Click
+    end
+    object ToolButton14: TToolButton
+      Left = 292
+      Top = 2
+      Caption = 'ToolButton14'
+      ImageIndex = 4
+      OnClick = ToolButton14Click
+    end
+    object ToolButton15: TToolButton
+      Left = 315
+      Top = 2
+      Caption = 'ToolButton15'
+      ImageIndex = 6
+      OnClick = ToolButton15Click
+    end
+    object ToolButton17: TToolButton
+      Left = 338
+      Top = 2
+      Caption = 'ToolButton17'
+      ImageIndex = 13
+      OnClick = ToolButton17Click
+    end
+    object ToolButton18: TToolButton
+      Left = 361
+      Top = 2
+      Caption = 'ToolButton18'
+      ImageIndex = 14
+      OnClick = ToolButton18Click
+    end
+    object ToolButton12: TToolButton
+      Left = 384
+      Top = 2
+      Width = 8
+      Caption = 'ToolButton12'
+      ImageIndex = 5
+      Style = tbsSeparator
+    end
+    object ToolButton1: TToolButton
+      Left = 392
+      Top = 2
+      Caption = 'ToolButton1'
+      ImageIndex = 7
+      OnClick = ToolButton1Click
+    end
+    object ToolButton19: TToolButton
+      Left = 415
+      Top = 2
+      Width = 8
+      Caption = 'ToolButton19'
+      ImageIndex = 8
+      Style = tbsSeparator
+    end
+    object ToolButton21: TToolButton
+      Left = 423
+      Top = 2
+      Width = 178
+      Caption = 'ToolButton21'
+      ImageIndex = 10
+      Style = tbsSeparator
+    end
+    object InfoText: TLabel
+      Left = 601
+      Top = 2
+      Width = 65
+      Height = 22
+      Caption = 'Aktivní výběr:'
+    end
+    object ToolButton20: TToolButton
+      Left = 666
+      Top = 2
+      Width = 7
+      Caption = 'ToolButton20'
+      ImageIndex = 9
+      Style = tbsSeparator
+    end
+    object info: TLabel
+      Left = 673
+      Top = 2
+      Width = 3
+      Height = 22
+    end
+  end
+  object UpDown1: TUpDown
+    Left = 249
+    Top = 68
+    Width = 16
+    Height = 21
+    Associate = Agrese
+    Min = 1
+    Max = 5
+    Position = 1
+    TabOrder = 1
+  end
+  object Agrese: TMaskEdit
+    Left = 169
+    Top = 68
+    Width = 80
+    Height = 21
+    TabOrder = 2
+    Text = '1'
+  end
+  object JmLevelu: TEdit
+    Left = 104
+    Top = 40
+    Width = 161
+    Height = 21
+    MaxLength = 50
+    TabOrder = 3
+    Text = 'noname'
+  end
+  object TypLevelu: TRadioGroup
+    Left = 280
+    Top = 32
+    Width = 121
+    Height = 73
+    Caption = 'Typ levelu'
+    ItemIndex = 0
+    Items.Strings = (
+      'standardní level'
+      'mapa')
+    TabOrder = 4
+  end
+  object b1: TCheckBox
+    Left = 512
+    Top = 40
+    Width = 17
+    Height = 17
+    Caption = 'b1'
+    TabOrder = 5
+  end
+  object b2: TCheckBox
+    Left = 512
+    Top = 64
+    Width = 17
+    Height = 17
+    Caption = 'CheckBox1'
+    TabOrder = 6
+  end
+  object b3: TCheckBox
+    Left = 512
+    Top = 88
+    Width = 17
+    Height = 17
+    Caption = 'CheckBox1'
+    TabOrder = 7
+  end
+  object b4: TCheckBox
+    Left = 648
+    Top = 40
+    Width = 17
+    Height = 17
+    Caption = 'CheckBox1'
+    TabOrder = 8
+  end
+  object b5: TCheckBox
+    Left = 648
+    Top = 64
+    Width = 17
+    Height = 17
+    Caption = 'CheckBox1'
+    TabOrder = 9
+  end
+  object UpDown2: TUpDown
+    Left = 249
+    Top = 100
+    Width = 16
+    Height = 21
+    Associate = CisLevelu
+    Min = 1
+    Max = 50
+    Position = 21
+    TabOrder = 10
+  end
+  object CisLevelu: TMaskEdit
+    Left = 169
+    Top = 100
+    Width = 80
+    Height = 21
+    TabOrder = 11
+    Text = '21'
+  end
+  object Menu: TMainMenu
+    Left = 352
+    Top = 200
+    object Soubor1: TMenuItem
+      Caption = '&Soubor'
+      object Nastlevel1: TMenuItem
+        Caption = '&Nový'
+        ShortCut = 16462  // Ctrl+N
+        OnClick = Nastlevel1Click
+      end
+      object Otevrit: TMenuItem
+        Caption = '&Otevřít ...'
+        ShortCut = 16463  // Ctrl+O
+        OnClick = OtevritClick
+      end
+      object N1: TMenuItem
+        Caption = '-'
+      end
+      object Uloit2: TMenuItem
+        Caption = '&Uložit'
+        ShortCut = 16467  // Ctrl+S
+        OnClick = Uloit2Click
+      end
+      object Uloitjako1: TMenuItem
+        Caption = 'Uložit j&ako ...'
+        OnClick = Uloitjako1Click
+      end
+      object N2: TMenuItem
+        Caption = '-'
+      end
+      object Konec1: TMenuItem
+        Caption = '&Konec'
+        ShortCut = 32843  // Alt+K
+        OnClick = Konec1Click
+      end
+    end
+    object Nastaven1: TMenuItem
+      Caption = '&O programu'
+      object Oprogramu1: TMenuItem
+        Caption = '&O programu ...'
+        OnClick = Oprogramu1Click
+      end
+    end
+  end
+  object OpenFile: TOpenDialog
+    DefaultExt = 'lvl'
+    Filter = 'Pacman levely|*.lvl'
+    Left = 352
+    Top = 168
+  end
+  object SaveAs: TSaveDialog
+    DefaultExt = 'lvl'
+    FileName = '*.lvl'
+    Filter = 'Pacman level|*.lvl'
+    Options = [ofOverwritePrompt, ofHideReadOnly, ofEnableSizing]
+    Left = 384
+    Top = 168
+  end
+  object Icons: TImageList
+    Left = 384
+    Top = 200
+    Bitmap = {
+      494C010111001300040010001000FFFFFFFFFF00FFFFFFFFFFFFFFFF424D3600
+      0000000000003600000028000000400000005000000001002000000000000050
+      00000000000000000000000000000000000000000000202090001F1F90001F1F
+      90001F1F8F001F1F8F001F1F90001F1F90001F1F90001F1F90001F1F8F002020
+      ... (21264 bytes total, saved to images/)}
+  end
+end

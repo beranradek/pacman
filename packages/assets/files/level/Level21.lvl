@@ -1,0 +1,39 @@
+{signatura: cislo standardniho levelu (u mapy 0) }
+s 21
+{jmeno levelu}
+j Egypt
+{rozmery herniho pole}
+r 15 30
+{herni plan, 0-prazdne pole; 1-zed; 2-kulicka;}
+p 2 2 2 2 1 0 0 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+p 2 2 2 2 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 0 0 0
+p 2 2 2 1 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 2 2 2 2 1 0 0
+p 2 2 1 0 0 0 0 1 1 0 0 0 0 0 1 1 0 0 0 0 0 1 2 1 0 0 2 1 0 0
+p 1 1 0 0 1 0 0 0 0 0 0 0 0 2 2 2 2 0 0 0 0 1 2 0 0 0 2 1 0 0
+p 0 0 0 0 0 1 0 0 0 0 0 0 1 1 1 1 1 1 0 0 0 1 2 2 2 0 0 2 1 0
+p 1 0 1 0 0 0 1 0 0 0 0 2 2 2 2 2 2 2 2 0 0 0 1 1 2 2 0 2 1 0
+p 1 0 0 1 0 0 0 0 0 1 1 1 1 1 2 2 1 1 1 1 1 0 0 0 1 2 0 2 1 1
+p 1 0 0 1 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 0 1 2 0 2 2 2
+p 0 0 0 0 0 0 1 1 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 1 2 0 0 0 0
+p 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 0 0 0 0
+p 0 0 0 1 1 1 1 1 2 1 1 1 1 1 2 2 1 1 1 1 1 2 1 1 1 1 1 0 0 0
+p 0 0 0 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 2 0 2 2 2 2 2 2 2 0 0 0
+p 1 1 1 1 1 2 1 1 1 1 1 2 1 1 1 1 1 1 2 1 1 1 1 1 2 1 1 1 1 1
+p 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+{souradnice pro 4 mozne hrace}
+h 13 3
+h 13 28
+h 13 11
+h 13 20
+{pocet nepratel a jejich souradnice}
+n 4
+n 3 15
+n 3 16
+n 9 8
+n 9 23
+{agresivita nepratel (1-5), nejvyssi agresivita je 5}
+a 3
+{typ zdi}
+z 2
+{vyskyt bonusu: pozirani nepr., zpomaleni, neviditelnost, +zivot, +body}
+b 0 0 1 1 1

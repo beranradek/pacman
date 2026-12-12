@@ -1,0 +1,16 @@
+{
+  "name": "@pacman/ui-classic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Classic Windows look: menu bar, modal dialogs, list box, styles",
+  "author": "Radek Beran <radek.beran@etnetera.cz>",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css"
+  },
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  }
+}

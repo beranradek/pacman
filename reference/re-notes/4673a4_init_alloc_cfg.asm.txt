@@ -1,0 +1,595 @@
+; Monster init, PacInit, CrInit, frees, EndGame, BonusInit, ReadConfig, ReadPlevel, SaveConfig
+; range 0x4673a4-0x467b48 (Pacman.exe, image base 0x400000, objdump -M intel)
+
+4673a4:mov    BYTE PTR [eax+0x1f],0x1
+4673a8:mov    BYTE PTR [eax+0x1c],0x0
+4673ac:mov    DWORD PTR [eax+0x18],0xff8080
+4673b3:mov    BYTE PTR [eax+0x1d],0x0
+4673b7:mov    BYTE PTR [eax+0x16],0x0
+4673bb:mov    BYTE PTR [eax+0x1e],0x0
+4673bf:xor    edx,edx
+4673c1:mov    DWORD PTR [eax+0x24],edx
+4673c4:ret
+4673c5:lea    eax,[eax+0x0]
+4673c8:call   0x45c18c
+4673cd:ret
+4673ce:mov    eax,eax
+4673d0:mov    eax,ds:0x46d28c
+4673d5:mov    eax,DWORD PTR [eax]
+4673d7:xor    ecx,ecx
+4673d9:mov    edx,0xb
+4673de:call   0x45febc
+4673e3:ret
+4673e4:push   ebx
+4673e5:push   esi
+4673e6:push   edi
+4673e7:push   ebp
+4673e8:mov    dl,0x4
+4673ea:mov    eax,0x4706cc
+4673ef:xor    ecx,ecx
+4673f1:mov    DWORD PTR [eax],ecx
+4673f3:add    eax,0x4
+4673f6:dec    dl
+4673f8:jne    0x4673ef
+4673fa:mov    eax,ds:0x46ec3c
+4673ff:mov    bl,BYTE PTR [eax+0x3a8]
+467405:test   bl,bl
+467407:jbe    0x467447
+467409:mov    ebp,0x4706cc
+46740e:mov    esi,0x46cfac
+467413:mov    edi,0x46cfbc
+467418:mov    eax,0x35
+46741d:call   0x40271c
+467422:mov    DWORD PTR [ebp+0x0],eax
+467425:mov    eax,DWORD PTR [ebp+0x0]
+467428:call   0x465c90
+46742d:mov    edx,DWORD PTR [esi]
+46742f:mov    eax,DWORD PTR [ebp+0x0]
+467432:mov    DWORD PTR [eax+0x18],edx
+467435:mov    edx,DWORD PTR [edi]
+467437:mov    DWORD PTR [eax+0x30],edx
+46743a:add    edi,0x4
+46743d:add    esi,0x4
+467440:add    ebp,0x4
+467443:dec    bl
+467445:jne    0x467418
+467447:pop    ebp
+467448:pop    edi
+467449:pop    esi
+46744a:pop    ebx
+46744b:ret
+46744c:push   ebx
+46744d:push   esi
+46744e:push   edi
+46744f:push   ecx
+467450:xor    eax,eax
+467452:mov    ds:0x46ec44,eax
+467457:xor    esi,esi
+467459:mov    bl,BYTE PTR ds:0x46ec4c
+46745f:test   bl,bl
+467461:jbe    0x467496
+467463:mov    BYTE PTR [esp],0x1
+467467:mov    eax,0x28
+46746c:call   0x40271c
+467471:mov    edi,eax
+467473:mov    eax,edi
+467475:call   0x4673a4
+46747a:test   esi,esi
+46747c:je     0x467481
+46747e:mov    DWORD PTR [esi+0x24],edi
+467481:cmp    BYTE PTR [esp],0x1
+467485:jne    0x46748d
+467487:mov    DWORD PTR ds:0x46ec44,edi
+46748d:mov    esi,edi
+46748f:inc    BYTE PTR [esp]
+467492:dec    bl
+467494:jne    0x467467
+467496:pop    edx
+467497:pop    edi
+467498:pop    esi
+467499:pop    ebx
+46749a:ret
+46749b:nop
+46749c:push   ebx
+46749d:push   esi
+46749e:mov    eax,ds:0x46ec3c
+4674a3:mov    bl,BYTE PTR [eax+0x3a8]
+4674a9:test   bl,bl
+4674ab:jbe    0x4674c5
+4674ad:mov    esi,0x4706cc
+4674b2:mov    edx,0x35
+4674b7:mov    eax,DWORD PTR [esi]
+4674b9:call   0x40273c
+4674be:add    esi,0x4
+4674c1:dec    bl
+4674c3:jne    0x4674b2
+4674c5:pop    esi
+4674c6:pop    ebx
+4674c7:ret
+4674c8:push   ebx
+4674c9:mov    ebx,0x46ec44
+4674ce:mov    eax,DWORD PTR [ebx]
+4674d0:test   eax,eax
+4674d2:je     0x4674eb
+4674d4:mov    edx,DWORD PTR [ebx]
+4674d6:mov    edx,DWORD PTR [edx+0x24]
+4674d9:mov    DWORD PTR [ebx],edx
+4674db:mov    edx,0x28
+4674e0:call   0x40273c
+4674e5:mov    eax,DWORD PTR [ebx]
+4674e7:test   eax,eax
+4674e9:jne    0x4674d4
+4674eb:mov    BYTE PTR ds:0x46ec4c,0x0
+4674f2:pop    ebx
+4674f3:ret
+4674f4:push   ebx
+4674f5:push   esi
+4674f6:mov    BYTE PTR ds:0x470238,0x0
+4674fd:mov    BYTE PTR ds:0x470239,0x1
+467504:mov    BYTE PTR ds:0x47023a,0x1
+46750b:mov    BYTE PTR ds:0x47023b,0x0
+467512:mov    bl,0x4
+467514:mov    esi,0x4706cc
+467519:mov    eax,DWORD PTR [esi]
+46751b:test   eax,eax
+46751d:je     0x46752d
+46751f:mov    edx,0x35
+467524:call   0x40273c
+467529:xor    eax,eax
+46752b:mov    DWORD PTR [esi],eax
+46752d:add    esi,0x4
+467530:dec    bl
+467532:jne    0x467519
+467534:call   0x4674c8
+467539:pop    esi
+46753a:pop    ebx
+46753b:ret
+46753c:push   ebx
+46753d:push   esi
+46753e:push   edi
+46753f:mov    edi,0x4704e4
+467544:mov    BYTE PTR [edi],0x14
+467547:mov    BYTE PTR [edi+0x6],0x2
+46754b:mov    BYTE PTR [edi+0x2],0xa
+46754f:mov    BYTE PTR [edi+0x7],0xf
+467553:mov    BYTE PTR [edi+0xd],0x7
+467557:mov    BYTE PTR [edi+0x9],0xf
+46755b:mov    BYTE PTR [edi+0xe],0x14
+46755f:mov    BYTE PTR [edi+0x14],0x4
+467563:mov    BYTE PTR [edi+0x10],0xf
+467567:mov    BYTE PTR [edi+0x15],0x19
+46756b:mov    BYTE PTR [edi+0x1b],0x1
+46756f:mov    BYTE PTR [edi+0x17],0x28
+467573:mov    BYTE PTR [edi+0x1c],0x14
+467577:mov    BYTE PTR [edi+0x22],0x3
+46757b:mov    BYTE PTR [edi+0x1e],0x19
+46757f:mov    bl,0x5
+467581:lea    esi,[edi+0x1]
+467584:call   0x4029d0
+467589:mov    eax,0xf
+46758e:call   0x402fe8
+467593:mov    BYTE PTR [esi],al
+467595:mov    al,BYTE PTR [esi+0x1]
+467598:mov    BYTE PTR [esi+0x2],al
+46759b:mov    BYTE PTR [esi+0x3],0x0
+46759f:add    esi,0x7
+4675a2:dec    bl
+4675a4:jne    0x467584
+4675a6:pop    edi
+4675a7:pop    esi
+4675a8:pop    ebx
+4675a9:ret
+4675aa:mov    eax,eax
+4675ac:push   ebp
+4675ad:mov    ebp,esp
+4675af:push   ecx
+4675b0:push   ebx
+4675b1:push   esi
+4675b2:mov    esi,0x470494
+4675b7:mov    edx,0x4678e0
+4675bc:mov    eax,0x4702c8
+4675c1:call   0x402d24
+4675c6:xor    eax,eax
+4675c8:push   ebp
+4675c9:push   0x467819
+4675ce:push   DWORD PTR fs:[eax]
+4675d1:mov    DWORD PTR fs:[eax],esp
+4675d4:mov    eax,0x4702c8
+4675d9:call   0x402ab4
+4675de:call   0x402884
+4675e3:mov    BYTE PTR [ebp-0x1],0x0
+4675e7:mov    BYTE PTR [ebp-0x2],0x0
+4675eb:mov    BYTE PTR [ebp-0x3],0x0
+4675ef:jmp    0x4677e5
+4675f4:mov    eax,0x4702c8
+4675f9:call   0x403040
+4675fe:mov    BYTE PTR [esi],al
+467600:call   0x402884
+467605:xor    eax,eax
+467607:mov    al,BYTE PTR [esi]
+467609:add    eax,0xffffff98
+46760c:cmp    eax,0x12
+46760f:ja     0x4677d6
+467615:mov    al,BYTE PTR [eax+0x467622]
+46761b:jmp    DWORD PTR [eax*4+0x467635]
+467622:pop    es
+467623:add    BYTE PTR [esi],al
+467625:add    al,0x1
+467627:add    eax,0x20000
+
+467634:add    edx,esi
+467636:ja     0x46767e
+467638:add    BYTE PTR [ebp+0x76],dl
+46763b:inc    esi
+46763c:add    BYTE PTR [esi+0x76],ch
+46763f:inc    esi
+467640:add    BYTE PTR [esi-0x51ffb98a],cl
+467646:jbe    0x46768e
+467648:add    dh,dh
+46764a:jbe    0x467692
+46764c:add    BYTE PTR [ecx],bh
+46764e:ja     0x467696
+467650:add    BYTE PTR [esi+0x77],dh
+467653:inc    esi
+467654:add    BYTE PTR [eax+0x4702c8],bh
+46765a:call   0x4030ac
+46765f:mov    ds:0x46ec48,al
+467664:call   0x402884
+467669:jmp    0x4677e5
+46766e:mov    eax,0x4702c8
+467673:call   0x4030ac
+467678:mov    edx,DWORD PTR ds:0x46ec3c
+46767e:mov    BYTE PTR [edx+0x3a8],al
+467684:call   0x402884
+467689:jmp    0x4677e5
+46768e:mov    eax,0x4702c8
+467693:call   0x4030ac
+467698:mov    edx,DWORD PTR ds:0x46ec3c
+46769e:mov    BYTE PTR [edx+0x3a9],al
+4676a4:call   0x402884
+4676a9:jmp    0x4677e5
+4676ae:inc    BYTE PTR [ebp-0x1]
+4676b1:mov    bl,0x1
+4676b3:mov    eax,0x4702c8
+4676b8:call   0x4030ac
+4676bd:xor    edx,edx
+4676bf:mov    dl,BYTE PTR [ebp-0x1]
+4676c2:mov    ecx,DWORD PTR ds:0x46ec3c
+4676c8:lea    edx,[ecx+edx*8]
+4676cb:xor    ecx,ecx
+4676cd:mov    cl,bl
+4676cf:mov    WORD PTR [edx+ecx*2+0x3a0],ax
+4676d6:
+4676d7:call   0x402884
+4676dc:inc    ebx
+4676dd:cmp    bl,0x5
+4676e0:jne    0x4676b3
+4676e2:mov    eax,0x4702c8
+4676e7:call   0x403190
+4676ec:call   0x402884
+4676f1:jmp    0x4677e5
+4676f6:mov    eax,0x4702c8
+4676fb:call   0x4030ac
+467700:mov    ds:0x4704e3,al
+467705:mov    eax,0x4702c8
+46770a:call   0x403040
+46770f:mov    BYTE PTR [esi],al
+467711:mov    edx,0x4704b0
+467716:mov    ecx,0x32
+46771b:mov    eax,0x4702c8
+467720:call   0x403184
+467725:mov    eax,0x4702c8
+46772a:call   0x403190
+46772f:call   0x402884
+467734:jmp    0x4677e5
+467739:inc    BYTE PTR [ebp-0x2]
+46773c:mov    eax,0x4702c8
+467741:call   0x403040
+467746:mov    BYTE PTR [esi],al
+467748:xor    eax,eax
+46774a:mov    al,BYTE PTR [ebp-0x2]
+46774d:imul   eax,eax,0xb
+467750:lea    edx,[eax+0x4706dd]
+467756:mov    ecx,0xa
+46775b:mov    eax,0x4702c8
+467760:call   0x403184
+467765:mov    eax,0x4702c8
+46776a:call   0x403190
+46776f:call   0x402884
+467774:jmp    0x4677e5
+467776:inc    BYTE PTR [ebp-0x3]
+467779:mov    eax,0x4702c8
+46777e:call   0x4030ac
+467783:xor    edx,edx
+467785:mov    dl,BYTE PTR [ebp-0x2]
+467788:mov    ecx,edx
+46778a:shl    edx,0x3
+46778d:sub    edx,ecx
+46778f:mov    WORD PTR [edx*2+0x47023a],ax
+467796:
+467797:mov    eax,0x4702c8
+46779c:call   0x403040
+4677a1:mov    BYTE PTR [esi],al
+4677a3:xor    eax,eax
+4677a5:mov    al,BYTE PTR [ebp-0x3]
+4677a8:mov    edx,eax
+4677aa:shl    eax,0x3
+4677ad:sub    eax,edx
+4677af:lea    edx,[eax*2+0x47022e]
+4677b6:mov    ecx,0xa
+4677bb:mov    eax,0x4702c8
+4677c0:call   0x403184
+4677c5:mov    eax,0x4702c8
+4677ca:call   0x403190
+4677cf:call   0x402884
+4677d4:jmp    0x4677e5
+4677d6:mov    eax,0x4702c8
+4677db:call   0x403190
+4677e0:call   0x402884
+4677e5:mov    eax,0x4702c8
+4677ea:call   0x402f90
+4677ef:call   0x402884
+4677f4:test   al,al
+4677f6:je     0x4675f4
+4677fc:xor    eax,eax
+4677fe:pop    edx
+4677ff:pop    ecx
+467800:pop    ecx
+467801:mov    DWORD PTR fs:[eax],edx
+467804:push   0x467820
+467809:mov    eax,0x4702c8
+46780e:call   0x402dec
+467813:call   0x402884
+467818:ret
+467819:jmp    0x40416c
+46781e:jmp    0x467809
+467820:mov    edx,0x4678f4
+467825:mov    eax,0x4702c8
+46782a:call   0x402d24
+46782f:xor    eax,eax
+467831:push   ebp
+467832:push   0x4678ca
+467837:push   DWORD PTR fs:[eax]
+46783a:mov    DWORD PTR fs:[eax],esp
+46783d:mov    eax,0x4702c8
+467842:call   0x402ab4
+467847:call   0x402884
+46784c:mov    eax,0x4702c8
+467851:call   0x4030ac
+467856:mov    ds:0x46ec4a,al
+46785b:mov    eax,0x4702c8
+467860:call   0x403190
+467865:call   0x402884
+46786a:xor    ebx,ebx
+46786c:jmp    0x46789a
+46786e:inc    ebx
+46786f:xor    eax,eax
+467871:mov    al,bl
+467873:imul   eax,eax,0x33
+467876:lea    edx,[eax+0x46ec1d]
+46787c:mov    ecx,0x32
+467881:mov    eax,0x4702c8
+467886:call   0x403184
+46788b:mov    eax,0x4702c8
+467890:call   0x403190
+467895:call   0x402884
+46789a:mov    eax,0x4702c8
+46789f:call   0x402f90
+4678a4:call   0x402884
+4678a9:test   al,al
+4678ab:je     0x46786e
+4678ad:xor    eax,eax
+4678af:pop    edx
+4678b0:pop    ecx
+4678b1:pop    ecx
+4678b2:mov    DWORD PTR fs:[eax],edx
+4678b5:push   0x4678d1
+4678ba:mov    eax,0x4702c8
+4678bf:call   0x402dec
+4678c4:call   0x402884
+4678c9:ret
+4678ca:jmp    0x40416c
+4678cf:jmp    0x4678ba
+4678d1:pop    esi
+4678d2:pop    ebx
+4678d3:pop    ecx
+4678d4:pop    ebp
+4678d5:ret
+4678d6:add    BYTE PTR [eax],al
+4678d8:(bad)
+4678d9:(bad)
+4678da:(bad)
+4678db:dec    DWORD PTR [ebx]
+4678dd:add    BYTE PTR [eax],al
+4678df:add    BYTE PTR [eax+0x63],dh
+4678e2:outs   dx,DWORD PTR ds:[esi]
+4678e3:outs   dx,BYTE PTR ds:[esi]
+4678e4:imul   sp,WORD PTR [edi+0x2e],0x6e69
+4678ea:imul   eax,DWORD PTR [eax],0xffffffff
+4678f0:or     al,BYTE PTR [eax]
+4678f2:add    BYTE PTR [eax],al
+4678f4:jo     0x467962
+4678f6:gs jbe 0x46795e
+4678f9:ins    BYTE PTR es:[edi],dx
+4678fa:imul   ebp,DWORD PTR cs:[esi+0x69],0x56530000
+467901:
+467902:push   edi
+467903:push   ecx
+467904:mov    esi,0x4702c8
+467909:mov    edi,0x46ec3c
+46790e:mov    edx,0x467af4
+467913:mov    eax,esi
+467915:call   0x402d24
+46791a:mov    eax,esi
+46791c:call   0x402ac0
+467921:call   0x402884
+467926:mov    edx,0x467b08
+46792b:mov    eax,esi
+46792d:call   0x404e44
+467932:xor    edx,edx
+467934:mov    dl,BYTE PTR ds:0x46ec48
+46793a:call   0x4034a4
+46793f:call   0x4034e0
+467944:call   0x402884
+467949:mov    edx,0x467b14
+46794e:mov    eax,esi
+467950:call   0x404e44
+467955:mov    edx,DWORD PTR [edi]
+467957:movzx  edx,BYTE PTR [edx+0x3a8]
+46795e:call   0x4034a4
+467963:call   0x4034e0
+467968:call   0x402884
+46796d:mov    edx,0x467b20
+467972:mov    eax,esi
+467974:call   0x404e44
+467979:mov    edx,DWORD PTR [edi]
+46797b:movzx  edx,BYTE PTR [edx+0x3a9]
+467982:call   0x4034a4
+467987:call   0x4034e0
+46798c:call   0x402884
+467991:mov    BYTE PTR [esp],0x1
+467995:mov    dl,0x6b
+467997:mov    eax,esi
+467999:call   0x403428
+46799e:call   0x402de0
+4679a3:call   0x402884
+4679a8:mov    bl,0x1
+4679aa:mov    dl,0x20
+4679ac:mov    eax,esi
+4679ae:call   0x403428
+4679b3:xor    edx,edx
+4679b5:mov    dl,BYTE PTR [esp]
+4679b8:mov    ecx,DWORD PTR [edi]
+4679ba:lea    edx,[ecx+edx*8]
+4679bd:xor    ecx,ecx
+4679bf:mov    cl,bl
+4679c1:movzx  edx,WORD PTR [edx+ecx*2+0x3a0]
+4679c8:
+4679c9:call   0x4034a4
+4679ce:call   0x402de0
+4679d3:call   0x402884
+4679d8:inc    ebx
+4679d9:cmp    bl,0x5
+4679dc:jne    0x4679aa
+4679de:mov    eax,esi
+4679e0:call   0x4034e0
+4679e5:call   0x402884
+4679ea:inc    BYTE PTR [esp]
+4679ed:cmp    BYTE PTR [esp],0x5
+4679f1:jne    0x467995
+4679f3:mov    edx,0x467b2c
+4679f8:mov    eax,esi
+4679fa:call   0x404e44
+4679ff:xor    edx,edx
+467a01:mov    dl,BYTE PTR ds:0x4704e3
+467a07:call   0x4034a4
+467a0c:call   0x402de0
+467a11:call   0x402884
+467a16:mov    dl,0x20
+467a18:mov    eax,esi
+467a1a:call   0x403428
+467a1f:mov    edx,0x4704b0
+467a24:call   0x4034ac
+467a29:call   0x4034e0
+467a2e:call   0x402884
+467a33:mov    BYTE PTR [esp],0x4
+467a37:mov    ebx,0x4706e8
+467a3c:mov    edx,0x467b38
+467a41:mov    eax,esi
+467a43:call   0x404e44
+467a48:mov    edx,ebx
+467a4a:call   0x4034ac
+467a4f:call   0x4034e0
+467a54:call   0x402884
+467a59:add    ebx,0xb
+467a5c:dec    BYTE PTR [esp]
+467a5f:jne    0x467a3c
+467a61:mov    BYTE PTR [esp],0x1
+467a65:mov    ebx,0x470248
+467a6a:cmp    BYTE PTR [esp],0xa
+467a6e:jae    0x467a9f
+467a70:mov    edx,0x467b44
+467a75:mov    eax,esi
+467a77:call   0x404e44
+467a7c:movzx  edx,WORD PTR [ebx]
+467a7f:call   0x4034a4
+467a84:mov    dl,0x20
+467a86:call   0x403428
+467a8b:lea    edx,[ebx-0xc]
+467a8e:call   0x4034ac
+467a93:call   0x4034e0
+467a98:call   0x402884
+467a9d:jmp    0x467acc
+467a9f:mov    edx,0x467b44
+467aa4:mov    eax,esi
+467aa6:call   0x404e44
+467aab:movzx  edx,WORD PTR [ebx]
+467aae:call   0x4034a4
+467ab3:mov    dl,0x20
+467ab5:call   0x403428
+467aba:lea    edx,[ebx-0xc]
+467abd:call   0x4034ac
+467ac2:call   0x402de0
+467ac7:call   0x402884
+467acc:inc    BYTE PTR [esp]
+467acf:add    ebx,0xe
+467ad2:cmp    BYTE PTR [esp],0xb
+467ad6:jne    0x467a6a
+467ad8:mov    eax,esi
+467ada:call   0x402dec
+467adf:call   0x402884
+467ae4:pop    edx
+467ae5:pop    edi
+467ae6:pop    esi
+467ae7:pop    ebx
+467ae8:ret
+467ae9:add    BYTE PTR [eax],al
+467aeb:add    bh,bh
+467aed:(bad)
+467aee:(bad)
+467aef:dec    DWORD PTR [ebx]
+467af1:add    BYTE PTR [eax],al
+467af3:add    BYTE PTR [eax+0x63],dh
+467af6:outs   dx,DWORD PTR ds:[esi]
+467af7:outs   dx,BYTE PTR ds:[esi]
+467af8:imul   sp,WORD PTR [edi+0x2e],0x6e69
+467afe:imul   eax,DWORD PTR [eax],0xffffffff
+467b04:add    al,BYTE PTR [eax]
+467b06:add    BYTE PTR [eax],al
+467b08:ins    BYTE PTR es:[edi],dx
+467b09:and    BYTE PTR [eax],al
+467b0b:add    bh,bh
+467b0d:(bad)
+467b0e:(bad)
+467b0f:inc    DWORD PTR [edx]
+467b11:add    BYTE PTR [eax],al
+467b13:add    BYTE PTR [eax+0x20],dh
+467b16:add    BYTE PTR [eax],al
+467b18:(bad)
+467b19:(bad)
+467b1a:(bad)
+467b1b:inc    DWORD PTR [edx]
+467b1d:add    BYTE PTR [eax],al
+467b1f:add    BYTE PTR [edx+0x20],bh
+467b22:add    BYTE PTR [eax],al
+467b24:(bad)
+467b25:(bad)
+467b26:(bad)
+467b27:inc    DWORD PTR [edx]
+467b29:add    BYTE PTR [eax],al
+467b2b:add    BYTE PTR [ebp+0x20],ch
+467b2e:add    BYTE PTR [eax],al
+467b30:(bad)
+467b31:(bad)
+467b32:(bad)
+467b33:inc    DWORD PTR [edx]
+467b35:add    BYTE PTR [eax],al
+467b37:add    BYTE PTR [edx+0x20],ch
+467b3a:add    BYTE PTR [eax],al
+467b3c:(bad)
+467b3d:(bad)
+467b3e:(bad)
+467b3f:inc    DWORD PTR [edx]
+467b41:add    BYTE PTR [eax],al
+467b43:add    BYTE PTR [eax+0x20],ch
+

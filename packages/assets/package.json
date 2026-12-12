@@ -1,0 +1,16 @@
+{
+  "name": "@pacman/assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original Pacman 1.0 assets (sprites, sounds, levels, pictures, icon) and pixel fonts with typed URL helpers",
+  "author": "Radek Beran <radek.beran@etnetera.cz>",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./fonts.css": "./src/fonts.css"
+  },
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  }
+}

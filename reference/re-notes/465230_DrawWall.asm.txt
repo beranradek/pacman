@@ -1,0 +1,235 @@
+; DrawWall/ClearCell/DrawBall/DrawBonus1..5 cell blitters (TCanvas.Draw of form TImages)
+; range 0x465230-0x465518 (Pacman.exe, image base 0x400000, objdump -M intel)
+
+465230:push   ebx
+465231:mov    ecx,DWORD PTR ds:0x46ec3c
+465237:mov    ecx,DWORD PTR [ecx+0x39c]
+46523d:mov    ecx,DWORD PTR [ecx+0x160]
+465243:xor    ebx,ebx
+465245:mov    bl,BYTE PTR ds:0x4704ac
+46524b:cmp    ebx,0x6
+46524e:ja     0x465355
+465254:jmp    DWORD PTR [ebx*4+0x46525b]
+46525b:push   ebp
+46525c:push   ebx
+46525d:inc    esi
+46525e:add    BYTE PTR [edi+0x52],dh
+465261:inc    esi
+465262:add    BYTE PTR [edx+edx*2+0x52c10046],bl
+465269:inc    esi
+46526a:add    dh,ah
+46526c:push   edx
+46526d:inc    esi
+46526e:add    BYTE PTR [ebx],cl
+465270:push   ebx
+465271:inc    esi
+465272:add    BYTE PTR [eax],dh
+465274:push   ebx
+465275:inc    esi
+465276:add    BYTE PTR [ebx+0x46ec3c1d],cl
+46527c:add    BYTE PTR [ebx+0x33c9b],cl
+465282:add    BYTE PTR [ebx+0x1689b],cl
+465288:add    BYTE PTR [ebx+0xf530c5b],cl
+46528e:mov    bh,0xc0
+465290:movzx  edx,dx
+465293:xchg   edx,eax
+465294:xchg   ecx,eax
+465295:call   0x41e08c
+46529a:pop    ebx
+46529b:ret
+46529c:mov    ebx,DWORD PTR ds:0x46ec3c
+4652a2:mov    ebx,DWORD PTR [ebx+0x340]
+4652a8:mov    ebx,DWORD PTR [ebx+0x168]
+4652ae:mov    ebx,DWORD PTR [ebx+0xc]
+4652b1:push   ebx
+4652b2:movzx  eax,ax
+4652b5:movzx  edx,dx
+4652b8:xchg   edx,eax
+4652b9:xchg   ecx,eax
+4652ba:call   0x41e08c
+4652bf:pop    ebx
+4652c0:ret
+4652c1:mov    ebx,DWORD PTR ds:0x46ec3c
+4652c7:mov    ebx,DWORD PTR [ebx+0x344]
+4652cd:mov    ebx,DWORD PTR [ebx+0x168]
+4652d3:mov    ebx,DWORD PTR [ebx+0xc]
+4652d6:push   ebx
+4652d7:movzx  eax,ax
+4652da:movzx  edx,dx
+4652dd:xchg   edx,eax
+4652de:xchg   ecx,eax
+4652df:call   0x41e08c
+4652e4:pop    ebx
+4652e5:ret
+4652e6:mov    ebx,DWORD PTR ds:0x46ec3c
+4652ec:mov    ebx,DWORD PTR [ebx+0x348]
+4652f2:mov    ebx,DWORD PTR [ebx+0x168]
+4652f8:mov    ebx,DWORD PTR [ebx+0xc]
+4652fb:push   ebx
+4652fc:movzx  eax,ax
+4652ff:movzx  edx,dx
+465302:xchg   edx,eax
+465303:xchg   ecx,eax
+465304:call   0x41e08c
+465309:pop    ebx
+46530a:ret
+46530b:mov    ebx,DWORD PTR ds:0x46ec3c
+465311:mov    ebx,DWORD PTR [ebx+0x3a0]
+465317:mov    ebx,DWORD PTR [ebx+0x168]
+46531d:mov    ebx,DWORD PTR [ebx+0xc]
+465320:push   ebx
+465321:movzx  eax,ax
+465324:movzx  edx,dx
+465327:xchg   edx,eax
+465328:xchg   ecx,eax
+465329:call   0x41e08c
+46532e:pop    ebx
+46532f:ret
+465330:mov    ebx,DWORD PTR ds:0x46ec3c
+465336:mov    ebx,DWORD PTR [ebx+0x3a4]
+46533c:mov    ebx,DWORD PTR [ebx+0x168]
+465342:mov    ebx,DWORD PTR [ebx+0xc]
+465345:push   ebx
+465346:movzx  eax,ax
+465349:movzx  edx,dx
+46534c:xchg   edx,eax
+46534d:xchg   ecx,eax
+46534e:call   0x41e08c
+465353:pop    ebx
+465354:ret
+465355:mov    ebx,DWORD PTR ds:0x46ec3c
+46535b:mov    ebx,DWORD PTR [ebx+0x33c]
+465361:mov    ebx,DWORD PTR [ebx+0x168]
+465367:mov    ebx,DWORD PTR [ebx+0xc]
+46536a:push   ebx
+46536b:movzx  eax,ax
+46536e:movzx  edx,dx
+465371:xchg   edx,eax
+465372:xchg   ecx,eax
+465373:call   0x41e08c
+465378:pop    ebx
+465379:ret
+46537a:mov    eax,eax
+46537c:push   ebx
+46537d:push   esi
+46537e:push   edi
+46537f:mov    edi,edx
+465381:mov    esi,eax
+465383:mov    eax,ds:0x46ec3c
+465388:mov    eax,DWORD PTR [eax+0x39c]
+46538e:mov    ebx,DWORD PTR [eax+0x160]
+465394:xor    edx,edx
+465396:mov    eax,DWORD PTR [ebx+0x10]
+465399:call   0x41d7f4
+46539e:xor    edx,edx
+4653a0:mov    eax,DWORD PTR [ebx+0x14]
+4653a3:call   0x41dad4
+4653a8:movzx  eax,si
+4653ab:add    eax,0x1a
+4653ae:push   eax
+4653af:movzx  eax,di
+4653b2:add    eax,0x1a
+4653b5:push   eax
+4653b6:movzx  ecx,di
+4653b9:movzx  edx,si
+4653bc:mov    eax,ebx
+4653be:call   0x41e314
+4653c3:pop    edi
+4653c4:pop    esi
+4653c5:pop    ebx
+4653c6:ret
+4653c7:nop
+4653c8:mov    ecx,DWORD PTR ds:0x46ec3c
+4653ce:mov    ecx,DWORD PTR [ecx+0x360]
+4653d4:mov    ecx,DWORD PTR [ecx+0x168]
+4653da:mov    ecx,DWORD PTR [ecx+0xc]
+4653dd:push   ecx
+4653de:movzx  ecx,dx
+4653e1:mov    edx,DWORD PTR ds:0x46ec3c
+4653e7:mov    edx,DWORD PTR [edx+0x39c]
+4653ed:mov    edx,DWORD PTR [edx+0x160]
+4653f3:movzx  eax,ax
+4653f6:xchg   edx,eax
+4653f7:call   0x41e08c
+4653fc:ret
+4653fd:lea    eax,[eax+0x0]
+465400:push   ebx
+465401:mov    ecx,DWORD PTR ds:0x46ec3c
+465407:mov    ecx,DWORD PTR [ecx+0x39c]
+46540d:mov    ecx,DWORD PTR [ecx+0x160]
+465413:mov    ebx,DWORD PTR ds:0x46ec3c
+465419:mov    ebx,DWORD PTR [ebx+0x364]
+46541f:mov    ebx,DWORD PTR [ebx+0x168]
+465425:mov    ebx,DWORD PTR [ebx+0xc]
+465428:push   ebx
+465429:movzx  eax,ax
+46542c:movzx  edx,dx
+46542f:xchg   edx,eax
+465430:xchg   ecx,eax
+465431:call   0x41e08c
+465436:pop    ebx
+465437:ret
+465438:push   ebx
+465439:mov    ecx,DWORD PTR ds:0x46ec3c
+46543f:mov    ecx,DWORD PTR [ecx+0x39c]
+465445:mov    ecx,DWORD PTR [ecx+0x160]
+46544b:mov    ebx,DWORD PTR ds:0x46ec3c
+465451:mov    ebx,DWORD PTR [ebx+0x368]
+465457:mov    ebx,DWORD PTR [ebx+0x168]
+46545d:mov    ebx,DWORD PTR [ebx+0xc]
+465460:push   ebx
+465461:movzx  eax,ax
+465464:movzx  edx,dx
+465467:xchg   edx,eax
+465468:xchg   ecx,eax
+465469:call   0x41e08c
+46546e:pop    ebx
+46546f:ret
+465470:push   ebx
+465471:mov    ecx,DWORD PTR ds:0x46ec3c
+465477:mov    ecx,DWORD PTR [ecx+0x39c]
+46547d:mov    ecx,DWORD PTR [ecx+0x160]
+465483:mov    ebx,DWORD PTR ds:0x46ec3c
+465489:mov    ebx,DWORD PTR [ebx+0x36c]
+46548f:mov    ebx,DWORD PTR [ebx+0x168]
+465495:mov    ebx,DWORD PTR [ebx+0xc]
+465498:push   ebx
+465499:movzx  eax,ax
+46549c:movzx  edx,dx
+46549f:xchg   edx,eax
+4654a0:xchg   ecx,eax
+4654a1:call   0x41e08c
+4654a6:pop    ebx
+4654a7:ret
+4654a8:push   ebx
+4654a9:mov    ecx,DWORD PTR ds:0x46ec3c
+4654af:mov    ecx,DWORD PTR [ecx+0x39c]
+4654b5:mov    ecx,DWORD PTR [ecx+0x160]
+4654bb:mov    ebx,DWORD PTR ds:0x46ec3c
+4654c1:mov    ebx,DWORD PTR [ebx+0x370]
+4654c7:mov    ebx,DWORD PTR [ebx+0x168]
+4654cd:mov    ebx,DWORD PTR [ebx+0xc]
+4654d0:push   ebx
+4654d1:movzx  eax,ax
+4654d4:movzx  edx,dx
+4654d7:xchg   edx,eax
+4654d8:xchg   ecx,eax
+4654d9:call   0x41e08c
+4654de:pop    ebx
+4654df:ret
+4654e0:push   ebx
+4654e1:mov    ecx,DWORD PTR ds:0x46ec3c
+4654e7:mov    ecx,DWORD PTR [ecx+0x39c]
+4654ed:mov    ecx,DWORD PTR [ecx+0x160]
+4654f3:mov    ebx,DWORD PTR ds:0x46ec3c
+4654f9:mov    ebx,DWORD PTR [ebx+0x374]
+4654ff:mov    ebx,DWORD PTR [ebx+0x168]
+465505:mov    ebx,DWORD PTR [ebx+0xc]
+465508:push   ebx
+465509:movzx  eax,ax
+46550c:movzx  edx,dx
+46550f:xchg   edx,eax
+465510:xchg   ecx,eax
+465511:call   0x41e08c
+465516:pop    ebx
+465517:ret

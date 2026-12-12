@@ -1,0 +1,268 @@
+object DHScore: TDHScore
+  Left = 353
+  Top = 178
+  Width = 349
+  Height = 441
+  HelpContext = 1
+  BorderIcons = [biSystemMenu, biMinimize]
+  Caption = 'Highscore'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {
+    0000010001002020000000000000A80C00001600000028000000200000004000
+    00000100180000000000800C000000000000000000000000000000000000D8B2
+    A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A855555500
+    0000000000000000000000000000000000000000000000000000474747D8B2A8
+    ... (3262 bytes total, saved to images/)}
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 16
+    Top = 8
+    Width = 184
+    Height = 13
+    Caption = '10 nejlepších podle počtu bodů:'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Label2: TLabel
+    Left = 16
+    Top = 40
+    Width = 9
+    Height = 13
+    Caption = '1.'
+  end
+  object Label4: TLabel
+    Left = 16
+    Top = 72
+    Width = 9
+    Height = 13
+    Caption = '2.'
+  end
+  object Label6: TLabel
+    Left = 16
+    Top = 104
+    Width = 9
+    Height = 13
+    Caption = '3.'
+  end
+  object Label8: TLabel
+    Left = 16
+    Top = 136
+    Width = 9
+    Height = 13
+    Caption = '4.'
+  end
+  object Label10: TLabel
+    Left = 16
+    Top = 168
+    Width = 9
+    Height = 13
+    Caption = '5.'
+  end
+  object Label12: TLabel
+    Left = 16
+    Top = 200
+    Width = 9
+    Height = 13
+    Caption = '6.'
+  end
+  object Label14: TLabel
+    Left = 16
+    Top = 232
+    Width = 9
+    Height = 13
+    Caption = '7.'
+  end
+  object Label16: TLabel
+    Left = 16
+    Top = 264
+    Width = 9
+    Height = 13
+    Caption = '8.'
+  end
+  object Label18: TLabel
+    Left = 16
+    Top = 296
+    Width = 9
+    Height = 13
+    Caption = '9.'
+  end
+  object Label20: TLabel
+    Left = 16
+    Top = 328
+    Width = 15
+    Height = 13
+    Caption = '10.'
+  end
+  object B2: TLabel
+    Left = 39
+    Top = 72
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B1: TLabel
+    Left = 39
+    Top = 40
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B4: TLabel
+    Left = 39
+    Top = 136
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B3: TLabel
+    Left = 39
+    Top = 104
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B6: TLabel
+    Left = 39
+    Top = 200
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B5: TLabel
+    Left = 39
+    Top = 168
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B8: TLabel
+    Left = 39
+    Top = 264
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B7: TLabel
+    Left = 39
+    Top = 232
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B10: TLabel
+    Left = 39
+    Top = 328
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object B9: TLabel
+    Left = 39
+    Top = 296
+    Width = 6
+    Height = 13
+    Caption = '0'
+  end
+  object J2: TLabel
+    Left = 143
+    Top = 72
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J1: TLabel
+    Left = 143
+    Top = 40
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J4: TLabel
+    Left = 143
+    Top = 136
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J3: TLabel
+    Left = 143
+    Top = 104
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J6: TLabel
+    Left = 143
+    Top = 200
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J5: TLabel
+    Left = 143
+    Top = 168
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J8: TLabel
+    Left = 143
+    Top = 264
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J7: TLabel
+    Left = 143
+    Top = 232
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J10: TLabel
+    Left = 143
+    Top = 328
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object J9: TLabel
+    Left = 143
+    Top = 296
+    Width = 9
+    Height = 13
+    Caption = '---'
+  end
+  object cup: TImage
+    Left = 264
+    Top = 32
+    Width = 63
+    Height = 83
+    Picture.Data = {
+      07544269746D6170763E0000424D763E00000000000036000000280000003F00
+      0000530000000100180000000000403E0000230B0000230B0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (16002 bytes total, saved to images/)}
+  end
+  object OKbtn: TButton
+    Left = 248
+    Top = 368
+    Width = 81
+    Height = 25
+    Caption = 'OK'
+    ModalResult = 1
+    TabOrder = 0
+  end
+end

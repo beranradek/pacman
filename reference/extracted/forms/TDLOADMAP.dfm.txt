@@ -1,0 +1,58 @@
+object DLoadMap: TDLoadMap
+  Left = 344
+  Top = 346
+  Width = 288
+  Height = 146
+  HelpContext = 4
+  BorderIcons = [biSystemMenu, biMinimize]
+  Caption = 'Načíst mapu ...'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {
+    0000010001002020000000000000A80C00001600000028000000200000004000
+    00000100180000000000800C000000000000000000000000000000000000D8B2
+    A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A855555500
+    0000000000000000000000000000000000000000000000000000474747D8B2A8
+    ... (3262 bytes total, saved to images/)}
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Label1: TLabel
+    Left = 8
+    Top = 8
+    Width = 239
+    Height = 13
+    Caption = 'Zadejte název mapy v adresáři level (bez přípony):'
+  end
+  object MapName: TEdit
+    Left = 56
+    Top = 40
+    Width = 153
+    Height = 21
+    HelpContext = 4
+    TabOrder = 0
+    OnKeyDown = MapNameKeyDown
+  end
+  object OKbtn: TButton
+    Left = 88
+    Top = 80
+    Width = 81
+    Height = 25
+    Caption = 'OK'
+    ModalResult = 1
+    TabOrder = 1
+  end
+  object Cancelbtn: TButton
+    Left = 184
+    Top = 79
+    Width = 81
+    Height = 25
+    Caption = 'Cancel'
+    ModalResult = 2
+    TabOrder = 2
+  end
+end

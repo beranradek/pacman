@@ -1,0 +1,10 @@
+CompanyName: Radek Beran
+FileDescription: 
+FileVersion: 1.0.0.0
+InternalName: 
+LegalCopyright: 
+LegalTrademarks: 
+OriginalFilename: 
+ProductName: Pacman Editor
+ProductVersion: 1.0.0.0
+Comments: 

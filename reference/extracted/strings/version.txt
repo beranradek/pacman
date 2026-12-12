@@ -1,0 +1,10 @@
+CompanyName: 
+FileDescription: Pacman 1.0
+FileVersion: 1.0.0.0
+InternalName: 
+LegalCopyright: Copyright © 2003, Radek Beran
+LegalTrademarks: 
+OriginalFilename: 
+ProductName: Pacman
+ProductVersion: 1.0.0.0
+Comments: 

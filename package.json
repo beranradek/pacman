@@ -1,0 +1,30 @@
+{
+  "name": "pacman-renewed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pacman 1.0 (2003) by Radek Beran - renewed browser edition (monorepo: game, level editor, shared packages)",
+  "author": "Radek Beran <radek.beran@etnetera.cz>",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:game": "npm run dev --workspace @pacman/game --",
+    "dev:editor": "npm run dev --workspace @pacman/editor --",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build:site": "npm run build && node tools/build-site.mjs",
+    "preview:site": "vite preview --outDir site --port 4173"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "~5.9",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}

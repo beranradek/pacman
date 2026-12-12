@@ -1,0 +1,37 @@
+{signatura: cislo standardniho levelu (u mapy 0) }
+s 38
+{jmeno levelu}
+j Oko
+{rozmery herniho pole}
+r 15 30
+{herni plan, 0-prazdne pole; 1-zed; 2-kulicka;}
+p 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0
+p 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 0
+p 1 2 1 0 2 1 0 2 1 1 1 1 2 0 0 0 0 2 1 1 1 1 2 0 1 2 0 1 2 1
+p 1 2 0 1 2 0 0 2 1 1 1 2 0 0 0 0 0 0 2 1 1 1 2 0 0 2 1 0 2 1
+p 1 2 2 2 2 1 1 2 1 1 2 0 0 0 0 0 0 0 0 2 1 1 2 1 1 2 2 2 2 1
+p 1 1 1 0 1 0 0 2 1 1 2 0 0 1 1 1 1 0 0 2 1 1 2 0 0 1 0 1 1 1
+p 1 0 0 0 1 0 1 2 1 2 0 0 1 2 2 2 2 1 0 0 2 1 2 1 0 1 0 0 0 1
+p 1 0 0 1 0 0 1 2 0 0 0 1 0 2 1 1 2 0 0 0 0 0 2 1 0 0 1 0 0 1
+p 1 0 0 0 1 0 1 2 1 2 0 0 1 2 2 2 2 1 0 0 2 1 2 1 0 1 0 0 0 1
+p 1 1 1 0 1 0 0 2 1 1 2 0 0 1 1 1 1 0 0 2 1 1 2 0 0 1 0 1 1 1
+p 1 2 2 2 2 1 1 2 1 1 2 0 0 0 0 0 0 0 0 2 1 1 2 1 1 2 2 2 2 1
+p 1 2 0 1 2 0 0 2 1 1 1 2 0 0 0 0 0 0 2 1 1 1 2 0 0 2 1 0 2 1
+p 1 2 1 0 2 1 0 2 1 1 1 1 2 0 0 0 0 2 1 1 1 1 2 0 1 2 0 1 2 1
+p 0 2 2 2 2 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1 2 2 2 2 0
+p 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0
+{souradnice pro 4 mozne hrace}
+h 1 1
+h 1 30
+h 15 1
+h 15 30
+{pocet nepratel a jejich souradnice}
+n 2
+n 8 13
+n 8 18
+{agresivita nepratel (1-5), nejvyssi agresivita je 5}
+a 4
+{typ zdi}
+z 5
+{vyskyt bonusu: pozirani nepr., zpomaleni, neviditelnost, +zivot, +body}
+b 0 1 0 1 1

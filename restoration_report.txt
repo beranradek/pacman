@@ -1,0 +1,32 @@
+I restored your 2003 game as a TypeScript game for Chrome, at /home/radek/dev/pacman-autocoded/pacman-renewed. It keeps the original rules, levels, graphics and sounds. I played it in Chrome and checked every screen against the original running in Wine. The typecheck has no errors, all 117 tests pass, and the build has no warnings. Nothing is committed: the folder is not a git repository yet.
+
+To run it: npm install, then npm run dev. Or run npm run build and serve the dist/ folder.
+
+How I recovered the original
+- Your Pacman.exe was not the game. It was an installer with the game packed inside, and REA could not unpack it. I ran the installer in a separate, temporary Wine setup. The real game files are now in reference/original-install/.
+- With REA I extracted the original pictures: the 6 wall types, the pellet, the 5 bonuses, the player icons, the trophy, the icon and the dialog layouts. They are in reference/extracted/.
+- With REA and Hopper a subagent decoded the game logic and wrote it down in reference/ORIGINAL_BEHAVIOR.md. This covers speeds, timers, monster AI, bonus timing, scoring, and the exact drawing of the pacmen and ghosts. The original draws those two in code, not from pictures. The old 2003 sounds and levels are the same as the files in your template.
+
+What is the same as the original
+The rules, the 40 levels plus Hurikán, the wall types, the bonuses, the 5 sounds, the window layout, the menus with their shortcuts, the dialogs and the highscore table. The pacmen and ghosts are drawn pixel by pixel like the original Windows drawing.
+
+Where your renewed requirements replace the original (every change is listed with its reason in README.md)
+- The texts are in English. The level names stay in Czech, as you wrote them.
+- New game can start from any level.
+- A final scoreboard shows points, bonuses collected and time survived.
+- Movement is smooth on any screen.
+- Esc asks before it ends the game.
+- The game waits for "Press any key to start" instead of starting at once.
+- Settings and highscores are saved in the browser.
+- Several bugs of the original are fixed, for example the highscore loading bug.
+- The About dialog does not show your old 2003 e-mail and web address.
+
+Decisions you may want to change
+- Speed: the game runs at the speed your code sets, 100 px/s, which is also what I measured in Wine. On Windows XP the original probably ran slower, about 64 px/s. If you remember it slower, I can make the speed a setting.
+- Cherries bonus: it has a dark-grey square behind it. The original picture has the same square, so I kept it.
+
+Not verified or not included
+- I could not hear the sounds, because the test browser has no audio output. I only confirmed that they load.
+- The level editor PEditor.exe is not rebuilt. I can do it if you want.
+
+The Wine helper and the virtual display are stopped. Your Steam/Proton processes were not touched.

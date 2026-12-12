@@ -1,0 +1,24 @@
+/* MS Sans Serif bitmap fonts (8, 10 bold, 12 pt) converted to pixel outlines; use them at 13, 16, 20 px. */
+@font-face {
+  font-family: 'PacSans8';
+  src: url('../files/fonts/PacSans8-Regular.ttf') format('truetype');
+  font-weight: normal;
+}
+
+@font-face {
+  font-family: 'PacSans8';
+  src: url('../files/fonts/PacSans8-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: 'PacSans10';
+  src: url('../files/fonts/PacSans10-Bold.ttf') format('truetype');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: 'PacSans12';
+  src: url('../files/fonts/PacSans12-Regular.ttf') format('truetype');
+  font-weight: normal;
+}

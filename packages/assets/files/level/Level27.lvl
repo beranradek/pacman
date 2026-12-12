@@ -1,0 +1,45 @@
+{signatura: cislo standardniho levelu (u mapy 0) }
+s 27
+{jmeno levelu}
+j Zákopy
+{rozmery herniho pole}
+r 15 30
+{herni plan, 0-prazdne pole; 1-zed; 2-kulicka;}
+p 0 1 0 0 0 1 0 2 0 0 0 0 0 0 2 1 0 0 0 1 0 2 0 0 0 0 0 0 2 1
+p 0 1 0 0 2 1 2 0 1 1 0 1 1 2 0 1 2 0 0 1 2 0 1 1 0 1 1 2 0 1
+p 0 1 0 0 0 1 0 2 1 2 0 0 1 0 2 1 0 0 0 1 0 2 1 0 0 2 1 0 2 1
+p 0 1 1 0 1 1 2 0 1 0 0 0 1 2 0 1 1 0 1 1 2 0 1 0 0 0 1 2 0 1
+p 0 0 0 0 0 0 0 2 1 0 0 0 1 0 2 0 0 0 0 0 0 2 1 0 0 0 1 0 2 1
+p 0 1 1 0 1 1 2 0 1 2 0 0 1 2 0 1 1 0 1 1 2 0 1 0 0 2 1 2 0 1
+p 0 1 0 0 0 1 0 2 1 1 0 1 1 0 2 1 0 0 0 1 0 2 1 1 0 1 1 0 2 1
+p 0 1 0 0 2 1 2 0 0 0 0 0 0 2 0 1 2 0 0 1 2 0 0 0 0 0 0 2 0 1
+p 0 1 0 0 0 1 0 2 1 1 0 1 1 0 2 1 0 0 0 1 0 2 1 1 0 1 1 0 2 1
+p 0 1 1 0 1 1 2 0 1 2 0 0 1 2 0 1 1 0 1 1 2 0 1 0 0 2 1 2 0 1
+p 0 0 0 0 0 0 0 2 1 0 0 0 1 0 2 0 0 0 0 0 0 2 1 0 0 0 1 0 2 1
+p 0 1 1 0 1 1 2 0 1 0 0 0 1 2 0 1 1 0 1 1 2 0 1 0 0 0 1 2 0 1
+p 0 1 0 0 0 1 0 2 1 2 0 0 1 0 2 1 0 0 0 1 0 2 1 0 0 2 1 0 2 1
+p 0 1 0 0 2 1 2 0 1 1 0 1 1 2 0 1 2 0 0 1 2 0 1 1 0 1 1 2 0 1
+p 0 1 0 0 0 1 0 2 0 0 0 0 0 0 2 1 0 0 0 1 0 2 0 0 0 0 0 0 2 1
+{souradnice pro 4 mozne hrace}
+h 1 1
+h 15 1
+h 5 1
+h 11 1
+{pocet nepratel a jejich souradnice}
+n 10
+n 1 3
+n 2 19
+n 3 12
+n 5 24
+n 8 3
+n 8 19
+n 11 24
+n 13 12
+n 14 19
+n 15 3
+{agresivita nepratel (1-5), nejvyssi agresivita je 5}
+a 1
+{typ zdi}
+z 5
+{vyskyt bonusu: pozirani nepr., zpomaleni, neviditelnost, +zivot, +body}
+b 1 1 0 1 1

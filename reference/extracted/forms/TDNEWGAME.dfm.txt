@@ -1,0 +1,162 @@
+object DNewGame: TDNewGame
+  Left = 357
+  Top = 183
+  Width = 439
+  Height = 452
+  HelpContext = 3
+  BorderIcons = [biSystemMenu, biMinimize]
+  Caption = 'Nová hra'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {
+    0000010001002020000001001800A80C00001600000028000000200000004000
+    000001001800000000000000000047000000470000000000000000000000D8B2
+    A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A855555500
+    0000000000000000000000000000000000000000000000000000474747D8B2A8
+    ... (3262 bytes total, saved to images/)}
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object n_dostupne: TLabel
+    Left = 48
+    Top = 16
+    Width = 117
+    Height = 16
+    Caption = 'Dostupné levely:'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -13
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object Label1: TLabel
+    Left = 232
+    Top = 56
+    Width = 77
+    Height = 13
+    Caption = 'Jména hráčů:'
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clWindowText
+    Font.Height = -11
+    Font.Name = 'MS Sans Serif'
+    Font.Style = [fsBold]
+    ParentFont = False
+  end
+  object N1: TImage
+    Left = 232
+    Top = 88
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object N2: TImage
+    Left = 232
+    Top = 120
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object N3: TImage
+    Left = 232
+    Top = 152
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object N4: TImage
+    Left = 232
+    Top = 184
+    Width = 27
+    Height = 27
+    Picture.Data = {
+      07544269746D617012090000424D120900000000000036000000280000001B00
+      00001B0000000100180000000000DC080000D30E0000D30E0000000000000000
+      0000E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0
+      E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DFE0E3DF
+      ... (2334 bytes total, saved to images/)}
+  end
+  object OKbtn: TBitBtn
+    Left = 232
+    Top = 376
+    Width = 81
+    Height = 25
+    Caption = 'OK'
+    ModalResult = 1
+    TabOrder = 0
+  end
+  object Button1: TButton
+    Left = 328
+    Top = 376
+    Width = 81
+    Height = 25
+    Caption = 'Cancel'
+    ModalResult = 2
+    TabOrder = 1
+  end
+  object dlevely: TListBox
+    Left = 8
+    Top = 48
+    Width = 209
+    Height = 361
+    HelpContext = 3
+    ItemHeight = 13
+    TabOrder = 2
+    OnKeyDown = dlevelyKeyDown
+  end
+  object Jm1: TEdit
+    Left = 280
+    Top = 88
+    Width = 129
+    Height = 21
+    HelpContext = 3
+    MaxLength = 10
+    TabOrder = 3
+  end
+  object Jm2: TEdit
+    Left = 280
+    Top = 120
+    Width = 129
+    Height = 21
+    HelpContext = 3
+    MaxLength = 10
+    TabOrder = 4
+  end
+  object Jm3: TEdit
+    Left = 280
+    Top = 152
+    Width = 129
+    Height = 21
+    HelpContext = 3
+    MaxLength = 10
+    TabOrder = 5
+  end
+  object Jm4: TEdit
+    Left = 280
+    Top = 184
+    Width = 129
+    Height = 21
+    HelpContext = 3
+    MaxLength = 10
+    TabOrder = 6
+  end
+end

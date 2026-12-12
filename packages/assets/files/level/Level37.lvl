@@ -1,0 +1,43 @@
+{signatura: cislo standardniho levelu (u mapy 0) }
+s 37
+{jmeno levelu}
+j Klášter
+{rozmery herniho pole}
+r 15 30
+{herni plan, 0-prazdne pole; 1-zed; 2-kulicka;}
+p 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+p 1 0 2 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 2 2 2 2 0 1
+p 1 2 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 2 1
+p 1 2 1 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 2 2 2 1 2 1
+p 1 2 1 2 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 2 1 2 1
+p 1 2 1 2 1 2 0 0 1 1 0 0 0 0 1 1 0 0 0 0 1 1 0 0 2 1 2 1 2 1
+p 1 0 0 0 1 2 0 0 1 1 0 0 0 1 1 1 1 0 0 0 1 1 0 0 2 1 0 0 0 1
+p 0 0 0 0 1 2 0 0 2 2 0 0 0 0 2 2 0 0 0 0 2 2 0 0 2 1 0 0 0 0
+p 1 0 0 0 1 1 0 0 1 1 0 0 0 0 1 1 0 0 0 0 1 1 0 0 1 1 0 0 0 1
+p 1 2 1 2 1 2 0 0 1 1 0 0 0 0 1 1 0 0 0 0 1 1 0 0 2 1 2 1 2 1
+p 1 2 1 2 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 2 1 2 1
+p 1 2 1 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 2 2 2 1 2 1
+p 1 2 1 1 1 1 1 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 1 1 1 1 1 2 1
+p 1 0 2 2 2 2 2 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 2 2 2 2 2 0 1
+p 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+{souradnice pro 4 mozne hrace}
+h 2 2
+h 2 29
+h 14 2
+h 14 29
+{pocet nepratel a jejich souradnice}
+n 8
+n 6 11
+n 6 14
+n 6 17
+n 6 20
+n 10 11
+n 10 14
+n 10 17
+n 10 20
+{agresivita nepratel (1-5), nejvyssi agresivita je 5}
+a 2
+{typ zdi}
+z 5
+{vyskyt bonusu: pozirani nepr., zpomaleni, neviditelnost, +zivot, +body}
+b 0 1 0 1 1

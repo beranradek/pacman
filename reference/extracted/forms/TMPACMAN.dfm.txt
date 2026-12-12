@@ -1,0 +1,404 @@
+object MPacman: TMPacman
+  Left = 165
+  Top = 128
+  Width = 808
+  Height = 587
+  Caption = 'Pacman 1.0'
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Icon.Data = {
+    0000010001002020000001001800A80C00001600000028000000200000004000
+    000001001800000000000000000047000000470000000000000000000000D8B2
+    A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A8D8B2A855555500
+    0000000000000000000000000000000000000000000000000000474747D8B2A8
+    ... (3262 bytes total, saved to images/)}
+  Menu = HlMenu
+  OldCreateOrder = False
+  Visible = True
+  WindowState = wsMaximized
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyDown = FormKeyDown
+  OnResize = FormResize
+  PixelsPerInch = 96
+  TextHeight = 13
+  object wall1: TImage
+    Left = 520
+    Top = 32
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000130B0000130B0000000000000000
+      00009D9B9B1615150B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B
+      0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B0B
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall2: TImage
+    Left = 560
+    Top = 32
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000230B0000230B0000000000000000
+      000000004E00004E00004F00004F00004F00004E00004F00004F00004F00004E
+      00004F00004F00005000005000004F00004F00004E00004F00004F00004F0000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall3: TImage
+    Left = 600
+    Top = 32
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000130B0000130B0000000000000000
+      0000800000860D0A870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B
+      870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E0B870E
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall4: TImage
+    Left = 640
+    Top = 32
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000230B0000230B0000000000000000
+      000032470A2D41002D41002D41002D41002D41002D41002D41002D41002D4100
+      2D41002D41002D41002D41002D41002D41002D41002D41002D41002D41002D41
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pacz1: TImage
+    Left = 520
+    Top = 72
+    Width = 18
+    Height = 18
+    Picture.Data = {
+      07544269746D617026040000424D260400000000000036000000280000001200
+      0000120000000100180000000000F0030000030F0000030F0000000000000000
+      000000364600364600364600354500314100243500132600525E00939A008F97
+      008D92000C2000293A0032420036460036460036460036460000003646003646
+      ... (1074 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pacz2: TImage
+    Left = 552
+    Top = 72
+    Width = 18
+    Height = 18
+    Picture.Data = {
+      07544269746D617026040000424D260400000000000036000000280000001200
+      0000120000000100180000000000F0030000030F0000030F0000000000000000
+      000000364600364600364600354500324300273B0019311F4D545D827C597E79
+      587C7500142E002C3F0033440036460036460036460036460000003646003646
+      ... (1074 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pacz3: TImage
+    Left = 584
+    Top = 72
+    Width = 18
+    Height = 18
+    Picture.Data = {
+      07544269746D617026040000424D260400000000000036000000280000001200
+      0000120000000100180000000000F0030000030F0000030F0000000000000000
+      000000364600364600364600354600324300293E001C36274A5074786E6F776D
+      6F7369001833002D400033440036460036460036460036460000003646003646
+      ... (1074 bytes total, saved to images/)}
+    Visible = False
+  end
+  object pacz4: TImage
+    Left = 616
+    Top = 72
+    Width = 18
+    Height = 18
+    Picture.Data = {
+      07544269746D617026040000424D260400000000000036000000280000001200
+      0000120000000100180000000000F0030000F30E0000F30E0000000000000000
+      0000003646003646003646003645003441002E35002726043F5E0D5B9A0C5A97
+      0C579200252000313A0034420036460036460036460036460000003646003646
+      ... (1074 bytes total, saved to images/)}
+    Visible = False
+  end
+  object ball: TImage
+    Left = 720
+    Top = 104
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000200B0000200B0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object bon1: TImage
+    Left = 520
+    Top = 104
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000000B0000000B0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object bon2: TImage
+    Left = 560
+    Top = 104
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000000B0000000B0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object bon3: TImage
+    Left = 600
+    Top = 104
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000000B0000000B0000000000000000
+      00001D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D
+      1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D1D
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object bon4: TImage
+    Left = 640
+    Top = 104
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000000B0000000B0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object bon5: TImage
+    Left = 680
+    Top = 104
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000F00A0000F00A0000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      0000000000000000000000000000000000000000000000000000000000000000
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object HPlocha: TPaintBox
+    Left = 8
+    Top = 8
+    Width = 782
+    Height = 516
+    Constraints.MaxHeight = 516
+    Constraints.MaxWidth = 782
+    OnPaint = HPlochaPaint
+  end
+  object wall5: TImage
+    Left = 680
+    Top = 32
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000200B0000200B0000000000000000
+      000021218B1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A
+      1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F8A1F1F
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object wall6: TImage
+    Left = 720
+    Top = 32
+    Width = 26
+    Height = 26
+    Picture.Data = {
+      07544269746D617056080000424D560800000000000036000000280000001A00
+      00001A000000010018000000000020080000000B0000000B0000000000000000
+      0000C88230C8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812E
+      C8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC8812EC881
+      ... (2146 bytes total, saved to images/)}
+    Visible = False
+  end
+  object SoundPick: TMediaPlayer
+    Left = 240
+    Top = 0
+    Width = 253
+    Height = 25
+    AutoEnable = False
+    Visible = False
+    TabOrder = 0
+  end
+  object SoundBonus: TMediaPlayer
+    Left = 240
+    Top = 32
+    Width = 253
+    Height = 25
+    AutoEnable = False
+    Visible = False
+    TabOrder = 1
+  end
+  object SoundKL: TMediaPlayer
+    Left = 240
+    Top = 64
+    Width = 253
+    Height = 25
+    AutoEnable = False
+    Visible = False
+    TabOrder = 2
+  end
+  object SoundGO: TMediaPlayer
+    Left = 240
+    Top = 96
+    Width = 253
+    Height = 25
+    AutoEnable = False
+    Visible = False
+    TabOrder = 3
+  end
+  object SoundKilled: TMediaPlayer
+    Left = 240
+    Top = 128
+    Width = 253
+    Height = 25
+    AutoEnable = False
+    Visible = False
+    TabOrder = 4
+  end
+  object HlMenu: TMainMenu
+    Left = 8
+    Top = 56
+    object Hra: TMenuItem
+      Caption = '&Hra'
+      HelpContext = 3
+      object Nova: TMenuItem
+        Caption = '&Nová hra ...'
+        HelpContext = 3
+        ShortCut = 113  // F2
+        OnClick = NovaClick
+      end
+      object NacistMapu: TMenuItem
+        Caption = 'Načíst &mapu ...'
+        HelpContext = 3
+        ShortCut = 114  // F3
+        OnClick = NacistMapuClick
+      end
+      object N2: TMenuItem
+        Caption = '-'
+      end
+      object MinLevel: TMenuItem
+        Caption = '&Minulý level'
+        HelpContext = 3
+        ShortCut = 116  // F5
+        OnClick = MinLevelClick
+      end
+      object NejLevel: TMenuItem
+        Caption = 'Nej&vyšší level'
+        HelpContext = 3
+        ShortCut = 117  // F6
+        OnClick = NejLevelClick
+      end
+      object N4: TMenuItem
+        Caption = '-'
+      end
+      object Highscore1: TMenuItem
+        Caption = '&Highscore ...'
+        HelpContext = 3
+        ShortCut = 32840  // Alt+H
+        OnClick = Highscore1Click
+      end
+      object N3: TMenuItem
+        Caption = '-'
+      end
+      object Konec: TMenuItem
+        Caption = '&Konec'
+        HelpContext = 3
+        ShortCut = 32843  // Alt+K
+        OnClick = KonecClick
+      end
+    end
+    object Nastaveni: TMenuItem
+      Caption = 'Na&stavení'
+      HelpContext = 3
+      object Setup: TMenuItem
+        Caption = 'Na&stavení ...'
+        HelpContext = 3
+        ShortCut = 32851  // Alt+S
+        OnClick = SetupClick
+      end
+    end
+    object OProgramu: TMenuItem
+      Caption = '&Nápověda'
+      HelpContext = 3
+      object Npovda1: TMenuItem
+        Caption = '&Nápověda'
+        HelpContext = 3
+        ShortCut = 112  // F1
+        OnClick = Npovda1Click
+      end
+      object N1: TMenuItem
+        Caption = '-'
+      end
+      object Pacman101: TMenuItem
+        Caption = '&O programu'
+        HelpContext = 3
+        ShortCut = 32847  // Alt+O
+        OnClick = Pacman101Click
+      end
+    end
+  end
+  object Casovac: TTimer
+    OnTimer = CasovacTimer
+    Left = 8
+    Top = 16
+  end
+  object CNepratel: TTimer
+    Interval = 10
+    OnTimer = CNepratelTimer
+    Left = 48
+    Top = 16
+  end
+  object CPacOpen: TTimer
+    Interval = 50
+    OnTimer = CPacOpenTimer
+    Left = 128
+    Top = 16
+  end
+  object CPacmanu: TTimer
+    Interval = 10
+    OnTimer = CPacmanuTimer
+    Left = 88
+    Top = 16
+  end
+  object OpenMap: TOpenDialog
+    DefaultExt = 'lvl'
+    Filter = 'Pacman level|*.lvl'
+    InitialDir = 'level'
+    Title = 'Otevřít mapu'
+    Left = 48
+    Top = 56
+  end
+end

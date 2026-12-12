@@ -1,0 +1,4 @@
+# Original 2003 data files: keep the bytes (Windows-1250, CRLF) exactly as they are.
+*.lvl -text
+*.ini -text
+reference/** -text

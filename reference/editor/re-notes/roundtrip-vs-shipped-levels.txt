@@ -1,0 +1,41 @@
+DIFF Hurikán.lvl lines 38 38 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (8, b'p 1 2 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 2', b'p 1 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 2'), (13, b'p 0 0 0 0 0 1 2 0 0 0 0 2 1 2 2 2 1 2 1 0 0 0 0 0 0 2 1 0 0 0', b'p 0 0 0 0 0 1 2 0 0 0 0 2 1 2 0 2 1 2 1 0 0 0 0 0 0 2 1 0 0 0')]
+IDENTICAL Level1.lvl
+IDENTICAL Level10.lvl
+DIFF Level11.lvl lines 49 49 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (7, b'p 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1', b'p 1 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 1'), (14, b'p 1 2 2 2 2 2 2 2 2 2 1 2 2 1 1 2 2 1 1 2 2 1 1 2 2 2 2 2 1 0', b'p 1 2 2 2 2 2 2 2 2 2 1 2 0 1 1 2 2 1 1 2 2 1 1 2 2 2 2 0 1 0')]
+IDENTICAL Level12.lvl
+IDENTICAL Level13.lvl
+DIFF Level14.lvl lines 41 41 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (8, b'p 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1', b'p 1 1 1 1 1 0 2 2 2 2 2 2 2 2 2 2 2 0 1 1 1 1 1'), (20, b'p 1 1 1 1 1 2 2 2 2 2 2 2 2 2 2 2 2 2 1 1 1 1 1', b'p 1 1 1 1 1 0 2 2 2 2 2 2 2 2 2 2 2 0 1 1 1 1 1')]
+DIFF Level15.lvl lines 36 36 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}')]
+DIFF Level16.lvl lines 40 40 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (16, b'p 0 0 0 1 1 2 2 2 1 1 2 2 2 2 1 1 2 2 2 1 1 2 2 1 1 2 2 2 2 1', b'p 0 0 0 1 1 2 2 2 1 1 2 2 2 2 1 1 2 2 2 1 1 2 2 1 1 2 0 2 2 1'), (17, b'p 0 0 0 1 2 2 2 2 2 1 2 2 2 2 1 2 2 2 2 2 1 1 2 2 1 2 2 2 2 1', b'p 0 0 0 1 2 2 0 2 2 1 2 2 2 2 1 2 2 2 2 2 1 1 2 2 1 2 2 2 2 1')]
+DIFF Level17.lvl lines 39 39 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (20, b'p 0 0 0 0 0 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 2 0 0 0 0 0 0 0 0', b'p 0 0 0 0 0 0 0 0 0 0 2 2 2 2 2 2 0 2 2 2 2 2 0 0 0 0 0 0 0 0')]
+DIFF Level18.lvl lines 41 41 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (14, b'p 0 0 0 0 1 2 1 0 2 2 2 2 2 2 2 0 1 2 1 0 0 0 0', b'p 0 0 0 0 1 0 1 0 2 2 2 2 2 2 2 0 1 0 1 0 0 0 0'), (31, b'n 10 9', b'n 8 6')]
+IDENTICAL Level19.lvl
+DIFF Level2.lvl lines 39 39 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (30, b'n 14 20', b'n 14 13'), (31, b'n 14 13 ', b'n 14 18')]
+IDENTICAL Level20.lvl
+IDENTICAL Level21.lvl
+IDENTICAL Level22.lvl
+IDENTICAL Level23.lvl
+IDENTICAL Level24.lvl
+IDENTICAL Level25.lvl
+IDENTICAL Level26.lvl
+IDENTICAL Level27.lvl
+IDENTICAL Level28.lvl
+IDENTICAL Level29.lvl
+IDENTICAL Level3.lvl
+IDENTICAL Level30.lvl
+IDENTICAL Level31.lvl
+IDENTICAL Level32.lvl
+IDENTICAL Level33.lvl
+IDENTICAL Level34.lvl
+IDENTICAL Level35.lvl
+IDENTICAL Level36.lvl
+IDENTICAL Level37.lvl
+IDENTICAL Level38.lvl
+IDENTICAL Level39.lvl
+DIFF Level4.lvl lines 41 38 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (8, b'p 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1', b'p 1 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 1'), (12, b'p 1 2 0 0 0 0 0 2 2 2 2 2 2 2 2 2 2 2 0 0 0 0 0 2 1', b'p 1 2 0 0 0 0 0 2 2 2 2 2 0 2 2 2 2 2 0 0 0 0 0 2 1')]
+IDENTICAL Level40.lvl
+DIFF Level5.lvl lines 38 38 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (8, b'p 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1', b'p 1 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 1'), (20, b'p 1 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 1', b'p 1 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 0 1')]
+IDENTICAL Level6.lvl
+IDENTICAL Level7.lvl
+IDENTICAL Level8.lvl
+DIFF Level9.lvl lines 37 37 [(4, b'{rozmery herniho pole} ', b'{rozmery herniho pole}'), (20, b'p 2 2 2 2 2 2 2 2 0 0 2 2 2 1 1 0 0 0 1 2 2 2 0 0 2 2 2 2 2 2', b'p 2 2 2 2 2 2 2 2 0 0 2 2 2 1 1 0 0 0 1 2 2 2 0 0 2 2 2 0 2 2')]

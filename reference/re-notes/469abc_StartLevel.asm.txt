@@ -1,0 +1,121 @@
+; Start level / all levels finished
+; range 0x469abc-0x469c8c (Pacman.exe, image base 0x400000, objdump -M intel)
+
+469abc:mov    al,ds:0x46ec49
+469ac1:cmp    al,BYTE PTR ds:0x46ec48
+469ac7:jbe    0x469b3a
+469ac9:cmp    BYTE PTR ds:0x46ec49,0x0
+469ad0:jbe    0x469ad8
+469ad2:dec    BYTE PTR ds:0x46ec49
+469ad8:mov    BYTE PTR ds:0x470238,0x0
+469adf:mov    BYTE PTR ds:0x470239,0x1
+469ae6:mov    BYTE PTR ds:0x47023a,0x1
+469aed:mov    BYTE PTR ds:0x47023b,0x0
+469af4:call   0x4674c8
+469af9:mov    eax,ds:0x46ec3c
+469afe:cmp    BYTE PTR [eax+0x3a9],0x1
+469b05:jne    0x469b20
+469b07:cmp    BYTE PTR ds:0x4706e4,0x0
+469b0e:je     0x469b20
+469b10:mov    eax,ds:0x46ec3c
+469b15:mov    eax,DWORD PTR [eax+0x38c]
+469b1b:call   0x462a08
+469b20:mov    eax,0x469c5c
+469b25:call   0x4296d4
+469b2a:call   0x4699bc
+469b2f:call   0x46749c
+469b34:call   0x46a5ec
+469b39:ret
+469b3a:cmp    DWORD PTR ds:0x470234,0x0
+469b41:jne    0x469b4f
+469b43:mov    al,ds:0x46ec49
+469b48:call   0x467b48
+469b4d:jmp    0x469b5d
+469b4f:xor    eax,eax
+469b51:call   0x467b48
+469b56:mov    BYTE PTR ds:0x46ec49,0x0
+469b5d:cmp    BYTE PTR ds:0x46ec4e,0x0
+469b64:je     0x469c50
+469b6a:cmp    DWORD PTR ds:0x470234,0x0
+469b71:jne    0x469b9a
+469b73:mov    eax,0x4704b0
+469b78:xor    edx,edx
+469b7a:mov    dl,BYTE PTR ds:0x46ec49
+469b80:imul   edx,edx,0x33
+469b83:add    edx,0x46ec1d
+469b89:mov    cl,0x32
+469b8b:call   0x402e80
+469b90:mov    al,ds:0x46ec49
+469b95:mov    ds:0x4704e3,al
+469b9a:call   0x467900
+469b9f:mov    BYTE PTR ds:0x470238,0x1
+469ba6:mov    BYTE PTR ds:0x470239,0x0
+469bad:mov    BYTE PTR ds:0x47023b,0x0
+469bb4:mov    eax,ds:0x46ec3c
+469bb9:mov    dl,BYTE PTR [eax+0x3a8]
+469bbf:test   dl,dl
+469bc1:jbe    0x469bd9
+469bc3:mov    eax,0x4706e0
+469bc8:mov    ecx,0x4706dc
+469bcd:mov    BYTE PTR [eax],0x0
+469bd0:mov    BYTE PTR [ecx],0x0
+469bd3:inc    ecx
+469bd4:inc    eax
+469bd5:dec    dl
+469bd7:jne    0x469bcd
+469bd9:mov    BYTE PTR ds:0x470507,0x0
+469be0:mov    eax,ds:0x46ec3c
+469be5:mov    dl,BYTE PTR [eax+0x3a8]
+469beb:test   dl,dl
+469bed:jbe    0x469c05
+469bef:mov    eax,0x4706cc
+469bf4:mov    ecx,DWORD PTR [eax]
+469bf6:mov    BYTE PTR [ecx+0x21],0x0
+469bfa:mov    BYTE PTR [ecx+0x22],0x0
+469bfe:add    eax,0x4
+469c01:dec    dl
+469c03:jne    0x469bf4
+469c05:mov    eax,ds:0x46ec3c
+469c0a:mov    eax,DWORD PTR [eax+0x330]
+469c10:mov    edx,0xa
+469c15:call   0x42b494
+469c1a:mov    eax,ds:0x46ec3c
+469c1f:mov    dl,BYTE PTR [eax+0x3a8]
+469c25:test   dl,dl
+469c27:jbe    0x469c3f
+469c29:mov    eax,0x4706cc
+469c2e:mov    ecx,DWORD PTR [eax]
+469c30:mov    BYTE PTR [ecx+0x16],0x0
+469c34:mov    BYTE PTR [ecx+0x34],0x0
+469c38:add    eax,0x4
+469c3b:dec    dl
+469c3d:jne    0x469c2e
+469c3f:call   0x468db4
+469c44:call   0x40a0f8
+469c49:fstp   QWORD PTR ds:0x470498
+469c4f:fwait
+469c50:ret
+469c51:add    BYTE PTR [eax],al
+469c53:add    bh,bh
+469c55:(bad)
+469c56:(bad)
+469c57:jmp    FWORD PTR ds:0x47000000
+469c5d:jb     0x469cc0
+469c5f:je     0x469cd6
+469c61:ins    BYTE PTR es:[edi],dx
+469c62:jne    0x469cce
+469c64:imul   ebp,DWORD PTR [eax+eiz*1],0x6f6b6f64
+469c6b:outs   dx,BYTE PTR ds:[esi]
+469c6c:call   0x20b008da
+469c71:push   0x73
+469c73:je     0x469cda
+469c75:and    BYTE PTR [eax+0x6f],dh
+469c78:jae    0x469ce6
+469c7a:gs outs dx,BYTE PTR fs:[esi]
+469c7d:in     eax,dx
+469c7e:and    BYTE PTR [ebp+eiz*2+0x76],ch
+469c82:gs ins BYTE PTR es:[edi],dx
+469c84:and    BYTE PTR [eax+0x72],ch
+469c87:jns    0x469caa
+469c89:add    BYTE PTR [eax],al
+

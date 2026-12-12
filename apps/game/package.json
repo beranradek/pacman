@@ -1,0 +1,21 @@
+{
+  "name": "@pacman/game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pacman 1.0 renewed - the game",
+  "author": "Radek Beran <radek.beran@etnetera.cz>",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && vite build --mode single",
+    "preview": "vite preview",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pacman/assets": "*",
+    "@pacman/gdi-sprites": "*",
+    "@pacman/level-format": "*",
+    "@pacman/ui-classic": "*"
+  }
+}

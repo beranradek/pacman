@@ -1,0 +1,29 @@
+/* Game page layout; the window chrome comes from @pacman/ui-classic. */
+
+:root {
+  --game-bg: #463600;
+}
+
+html,
+body {
+  background: var(--game-bg);
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.stage {
+  flex: 1;
+  position: relative;
+  min-height: 0;
+  background: var(--game-bg);
+}
+
+.screen {
+  position: absolute;
+  display: block;
+  image-rendering: pixelated;
+}

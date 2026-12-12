@@ -1,0 +1,16 @@
+TDABOUT	Icon.Data	3262	TIcon 1 image(s)	TDABOUT.DAbout.Icon.ico, TDABOUT.DAbout.Icon_32x32_24bit.png
+TEDITOR	Icon.Data	3262	TIcon 1 image(s)	TEDITOR.Editor.Icon.ico, TEDITOR.Editor.Icon_32x32_24bit.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.wall1.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.wall2.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.wall3.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.wall4.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.ball.Picture.png
+TEDITOR	Picture.Data	2334	TBitmap 27x27 24bpp	TEDITOR.pac1.Picture.png
+TEDITOR	Picture.Data	2334	TBitmap 27x27 24bpp	TEDITOR.pac2.Picture.png
+TEDITOR	Picture.Data	2334	TBitmap 27x27 24bpp	TEDITOR.pac3.Picture.png
+TEDITOR	Picture.Data	2334	TBitmap 27x27 24bpp	TEDITOR.pac4.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.enemy.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.background.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.wall5.Picture.png
+TEDITOR	Picture.Data	2146	TBitmap 26x26 24bpp	TEDITOR.wall6.Picture.png
+TEDITOR	Bitmap	21264	ImageList IL v0x101 count=17 16x16 bk=0xffffffff flags=0xff bitmaps=2	TEDITOR.Icons.Bitmap.strip.png, TEDITOR.Icons.Bitmap.mask.png, TEDITOR.Icons.Bitmap.00..16.png

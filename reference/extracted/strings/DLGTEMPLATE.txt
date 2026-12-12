@@ -1,0 +1,4 @@
+DIALOG style=0x54000444 exstyle=0x00000000 items=1 x=0 y=0 cx=316 cy=76
+menu='' class='' title=''
+font=8pt 'MS Sans Serif'
+(This is the standard Delphi VCL "DLGTEMPLATE" used by TCommonDialog hooks; not game UI.)

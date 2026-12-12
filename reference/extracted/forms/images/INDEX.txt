@@ -1,0 +1,33 @@
+TDABOUT	Icon.Data	3262	TIcon 1 image(s)	TDABOUT.DAbout.Icon.ico, TDABOUT.DAbout.Icon_32x32_24bit.png
+TDABOUT	Picture.Data	71790	TBitmap 171x139 24bpp	TDABOUT.PacLogo.Picture.png
+TDHELP	Icon.Data	3262	TIcon 1 image(s)	TDHELP.DHelp.Icon.ico, TDHELP.DHelp.Icon_32x32_24bit.png
+TDHSCORE	Icon.Data	3262	TIcon 1 image(s)	TDHSCORE.DHScore.Icon.ico, TDHSCORE.DHScore.Icon_32x32_24bit.png
+TDHSCORE	Picture.Data	16002	TBitmap 63x83 24bpp	TDHSCORE.cup.Picture.png
+TDLOADMAP	Icon.Data	3262	TIcon 1 image(s)	TDLOADMAP.DLoadMap.Icon.ico, TDLOADMAP.DLoadMap.Icon_32x32_24bit.png
+TDNEWGAME	Icon.Data	3262	TIcon 1 image(s)	TDNEWGAME.DNewGame.Icon.ico, TDNEWGAME.DNewGame.Icon_32x32_24bit.png
+TDNEWGAME	Picture.Data	2334	TBitmap 27x27 24bpp	TDNEWGAME.N1.Picture.png
+TDNEWGAME	Picture.Data	2334	TBitmap 27x27 24bpp	TDNEWGAME.N2.Picture.png
+TDNEWGAME	Picture.Data	2334	TBitmap 27x27 24bpp	TDNEWGAME.N3.Picture.png
+TDNEWGAME	Picture.Data	2334	TBitmap 27x27 24bpp	TDNEWGAME.N4.Picture.png
+TDSETUP	Icon.Data	3262	TIcon 1 image(s)	TDSETUP.DSetup.Icon.ico, TDSETUP.DSetup.Icon_32x32_24bit.png
+TDSETUP	Picture.Data	2334	TBitmap 27x27 24bpp	TDSETUP.Image1.Picture.png
+TDSETUP	Picture.Data	2334	TBitmap 27x27 24bpp	TDSETUP.Image2.Picture.png
+TDSETUP	Picture.Data	2334	TBitmap 27x27 24bpp	TDSETUP.Image3.Picture.png
+TDSETUP	Picture.Data	2334	TBitmap 27x27 24bpp	TDSETUP.Image4.Picture.png
+TMPACMAN	Icon.Data	3262	TIcon 1 image(s)	TMPACMAN.MPacman.Icon.ico, TMPACMAN.MPacman.Icon_32x32_24bit.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.wall1.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.wall2.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.wall3.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.wall4.Picture.png
+TMPACMAN	Picture.Data	1074	TBitmap 18x18 24bpp	TMPACMAN.pacz1.Picture.png
+TMPACMAN	Picture.Data	1074	TBitmap 18x18 24bpp	TMPACMAN.pacz2.Picture.png
+TMPACMAN	Picture.Data	1074	TBitmap 18x18 24bpp	TMPACMAN.pacz3.Picture.png
+TMPACMAN	Picture.Data	1074	TBitmap 18x18 24bpp	TMPACMAN.pacz4.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.ball.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.bon1.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.bon2.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.bon3.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.bon4.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.bon5.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.wall5.Picture.png
+TMPACMAN	Picture.Data	2146	TBitmap 26x26 24bpp	TMPACMAN.wall6.Picture.png
