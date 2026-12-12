@@ -49,6 +49,10 @@ No installation is needed. Use one of these ways in Chrome (or another current b
 
 Settings, highscores and unlocked levels are saved in the browser, separately for each address or file location.
 
+If some keys do nothing (for example D, or J, K, L), a browser extension with one-key shortcuts takes them before the
+game: for example Vimium (D scrolls the page). Turn the extension off for the game's site, in Vimium: Options >
+Excluded URLs and keys > `https://beranradek.github.io/*`.
+
 ## Develop
 
 Requirements: Node.js 20.19+ (or 22.12+) and npm. All commands run from the repository root.
